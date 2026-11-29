@@ -1,4 +1,4 @@
-21000	Уклонение	20100	icon_skills.tumbling_tex	Быстрое уклонение	icon_crest.e_crestactiveattackspeedup_tex	30% вероятность на 10 секунд повысить скорость атаки на 15%.
+21000	Уклонение	20100	icon_skills.tumbling_tex	Быстрое уклонение	icon_crest.e_crestactiveattackspeedup_tex	60% вероятность на 10 секунд повысить скорость атаки на 15%.
 21001	Ответный удар	130100	icon_skills.risingattack_tex	Стремительный ответный удар	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 20%.
 21002	Смерть с небес	100100	icon_skills.evasionattack_tex	Неизбежная смерть с небес	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
 21003	Инстинкт охотника	0		Тест	icon_skills.voidtrap_tex	Нет эффекта
@@ -12,7 +12,7 @@
 21014	Смерть с небес	100100	icon_skills.evasionattack_tex	Быстрая смерть с небес	icon_crest.e_crestactiveattackspeedup_tex	60% вероятность на 10 секунд повысить скорость атаки на 15%.
 21015	Уклонение	20100	icon_skills.tumbling_tex	Нескончаемое уклонение	icon_crest.e_crestactivecooltimereset_tex	Снижает расход решимости на 100 единиц.
 21016	Круговой удар	170100	icon_skills.stormcut_tex	Стремительный боевой клич	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
-21017	Град ударов	40100	icon_skills.pointattack_tex	Восстанавливающий град ударов	icon_crest.e_crestpassivehpheal_tex	Мгновенно восстанавливает 0,5% HP.
+21017	Град ударов	40100	icon_skills.pointattack_tex	Восстанавливающий град ударов	icon_crest.e_crestpassivehpheal_tex	Мгновенно восстанавливает 0.5% HP.
 21018	Удар воина	180100	icon_skills.aggravatingstrike_tex	Живительный удар воина	icon_crest.e_crestpassivehpdown_tex	Снижает расход HP на 50%.
 21019	Круговой удар	170100	icon_skills.stormcut_tex	Усиленный круговой удар	icon_crest.e_crestpassiveattackup_tex	+25% к наносимому умением урону.
 21020	Разъяряющий порез	160100	icon_skills.rushingslash_tex	Стремительный разъяряющий порез	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 25%.
@@ -47,11 +47,11 @@
 21052	Рваная рана	290100	icon_skills.dualslash_tex	Усиленная рваная рана	icon_crest.e_crestpassiveattackup_tex	Увеличивает урон умения на 25% и увеличивает получение преимущества от него.
 21053	Рваная рана	290100	icon_skills.dualslash_tex	Блистательная рваная рана	icon_crest.e_crestpassivempdown_tex	Снижает потребление MP на 80.
 21054	Рваная рана	290100	icon_skills.dualslash_tex	Символ возможностей	icon_crest.e_crestactivecooltimereset_tex	50% вероятность сбросить время перезарядки умения.
-21055	Рваная рана	290100	icon_skills.dualslash_tex	Потенциальная рваная рана	icon_crest.e_crestactivecooltimereset_tex	60% вероятность сбросить время перезарядки умения.
+21055	Рваная рана	290100	icon_skills.dualslash_tex	Потенциальная рваная рана	icon_crest.e_crestactivecooltimereset_tex	70% вероятность сбросить время перезарядки умения.
 21056	Прорезающий выпад	280100	icon_skills.dualrapidpiercing_tex	Символ времени	icon_crest.e_crestpassivedurationup_tex	Увеличивает продолжительность эффекта союзников на 50%.
 21064	Град ударов	40100	icon_skills.pointattack_tex	Усиленный град ударов	icon_crest.e_crestpassiveattackup_tex	+25% к наносимому умением урону.
 21065	Смерть с небес	100100	icon_skills.evasionattack_tex	Неизбежная смерть с небес	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
-21066	Град ударов	40100	icon_skills.pointattack_tex	Восстанавливающий град ударов	icon_crest.e_crestpassivehpheal_tex	Мгновенно восстанавливает 0,5% HP.
+21066	Град ударов	40100	icon_skills.pointattack_tex	Восстанавливающий град ударов	icon_crest.e_crestpassivehpheal_tex	Мгновенно восстанавливает 0.5% HP.
 21067	Уклонение	20100	icon_skills.tumbling_tex	Нескончаемое уклонение	icon_crest.e_crestactivecooltimereset_tex	Снижает расход решимости на 100 единиц.
 21068	Защитная стойка	90100	icon_skills.ironwillb_tex	Несокрушимая защитная стойка	icon_crest.e_crestpassiveskilleffectup_tex	Увеличивает выносливость и базовое равновесие на 10%.
 21069	Удар воина	180100	icon_skills.aggravatingstrike_tex	Живительный удар воина	icon_crest.e_crestpassivehpdown_tex	Снижает расход HP на 50%.
@@ -372,7 +372,7 @@
 25005	Магический барьер	100100	icon_skills.manashield_tex	Несокрушимый магический барьер	icon_crest.e_crestactivedefenceup_tex	+ 20% к выносливости на 15 секунд.
 25006	Печать молний	30100	icon_skills.shocktrap_tex	Лихая печать молний (Комета)	icon_crest.e_crestnextskillattackup_tex	+20% к наносимому умением "Комета" урону в цепочке умений.
 25009	Восстановление маны	50100	icon_skills.mpcondensing_tex	Энергичное восстановление маны	icon_crest.e_crestpassivemprecoveryup_tex	Увеличивает количество восстанавливаемых МР на 10%.
-25010	Магическое усиление	340100	icon_skills.c5_strengthenmana	Стремительное магическое усиление	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 20%.
+25010	Магическое усиление	340100	icon_skills.c5_strengthenmana	Стремительное магическое усиление	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 25%.
 25011	Магический барьер	100100	icon_skills.manashield_tex	Стремительный магический барьер	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 20%.
 25012	Разрушающий луч	120100	icon_skills.lightofruin_tex	Стремительный разрушающий луч	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 20%.
 25013	Ледяная сфера	20100	icon_skills.c5_iceorb	Стремительная ледяная сфера	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
@@ -462,7 +462,7 @@
 25105	Мистический шар	40100	icon_skills.blastball_tex	Режущий мистический шар	icon_crest.e_crestpassivecriticalup_tex	Увеличивает вероятность нанесения критического удара в 2,5 раза на 5 секунд.
 25106	Каменная кожа	280100	icon_skills.stoneshape_tex	Неутомимая каменная кожа	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
 25107	Новая звезда	300100	icon_skills.manaburst_tex	Режущая новая звезда	icon_crest.e_crestpassivecriticalup_tex	Увеличивает вероятность нанесения критического удара в 2,5 раза на 4 секунды.
-25108	Разряд молнии	110100	icon_skills.c5_lightningstruck	Символ возможностей	icon_crest.e_crestactivecooltimereset_tex	50% вероятность сбросить время перезарядки умения.
+25108	Разряд молнии	110100	icon_skills.c5_lightningstruck	Символ возможностей	icon_crest.e_crestactivecooltimereset_tex	75% вероятность сбросить время перезарядки умения.
 25109	Ледяное копье	350100	icon_skills.icespear_tex	Символ пробуждения	icon_crest.e_crestpassiveattackup_tex	Повышает урон от умения на 12%.
 26000	Град стрел	20100	icon_skills.arrowshower_tex	Возрастающий град стрел	icon_crest.e_crestpassivelockontargetup_tex	Увеличивает максимальное количество захватываемых умением целей на 0%.
 26001	Прицельный выстрел	30100	icon_skills.chargearrow_tex	Дальнобойный прицельный выстрел	icon_crest.e_crestpassiverangeup_tex	Увеличивает радиус действия на 3 метра.
@@ -634,7 +634,7 @@
 27078	Оберегающий тотем	370100	icon_skills.energiesofprotection_tex	Восстанавливающий оберегающий тотем	icon_crest.e_crestactivehprecoveryup_tex	Увеличивает количество восстанавливаемых HP персонажа и членов группы на 20%
 27079	Воскрешение	100100	icon_skills.resurrect_tex	Ускоренное воскрешение	icon_crest.e_crestpassiveskillspeedup_tex	Увеличивает скорость использования умения на 20%.
 27080	Обет перерождения	120100	icon_skills.autoresurrect_tex	Стремительный обет перерождения	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 30%.
-27081	Сфера жизни Аруна	180100	icon_skills.hprefresher_tex	Восстанавливающая сфера жизни Аруна	icon_crest.e_crestpassivehprecoveryup_tex	После использования умения восстанавливается 35 000 HP
+27081	Сфера жизни Аруна	180100	icon_skills.hprefresher_tex	Восстанавливающая сфера жизни Аруна	icon_crest.e_crestpassivehprecoveryup_tex	После использования умения восстанавливается 70 000 HP
 27082	Миньон-целитель	270100	icon_skills.summonspiritofheal_tex	Задерживающий миньон-целитель	icon_crest.e_crestpassivedurationup_tex	Увеличивает продолжительность жизни миньона на 25%.
 27084	Град проклятий	240100	icon_skills.painfulshackle_tex	Ослабляющий град проклятий	icon_crest.e_crestactivedefencedown_tex	Уменьшает выносливость цели на 10% в течение 21 сек.
 27085	Воскрешение	100100	icon_skills.resurrect_tex	Мощное воскрешение	icon_crest.e_crestpassivehprecoveryup_tex	100% восстановление HP/MP при воскрешении.
@@ -751,7 +751,7 @@
 29001	Лязгающие косы	10100	icon_skills.comboattack2_tex	Энергичные лязгающие косы	icon_crest.e_crestpassivemprecoveryup_tex	Увеличивает количество восстанавливаемых МР на 20%.
 29002	Лязгающие косы	10100	icon_skills.comboattack2_tex	Быстрые лязгающие косы	icon_crest.e_crestactiveattackspeedup_tex	10% вероятность на 10 секунд повысить скорость атаки на 15%.
 29003	Лязгающие косы	10100	icon_skills.comboattack2_tex	Режущие лязгающие косы	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
-29004	Двойной разрез	30100	icon_skills.chainsmash_tex	Восстанавливающий двойной разрез	icon_crest.e_crestpassivehpheal_tex	При каждом ударе восстанавливает 1,5% HP.
+29004	Двойной разрез	30100	icon_skills.chainsmash_tex	Восстанавливающий двойной разрез	icon_crest.e_crestpassivehpheal_tex	При каждом ударе восстанавливает 1.5% HP.
 29005	Двойной разрез	30100	icon_skills.chainsmash_tex	Лихой двойной разрез (Свирепый удар)	icon_crest.e_crestnextskillattackup_tex	На 30% увеличивает урон умения "Свирепый удар" в течение 5 секунд.
 29006	Разделяющий удар	40100	icon_skills.chainblow_tex	Мощный разделяющий удар	icon_crest.e_crestpassiveattackup_tex	+15% к наносимому умением урону.
 29007	Разделяющий удар	40100	icon_skills.chainblow_tex	Режущий разделяющий удар	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
@@ -876,15 +876,15 @@
 30071	Месть Балдера	130100	icon_skills.flashcannon_tex	Усиленная месть Балдера	icon_crest.e_crestpassiveattackup_tex	+20% к наносимому умением урону.
 30072	Перезарядка с перекатом	400100	icon_skills.ambushrolling_tex	Символ стремительности	icon_crest.e_crestpassivecooltimedown_tex	-20% к времени перезарядки.
 30073	Призыв РП	0		Режущий спутник	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара на 1 секунду, при этом призывается РП без умения восстановления.
-30074	Выстрел	10100	icon_skills.cannonshot_tex	Стремительный выстрел	icon_crest.e_crestactiveattackspeedup_tex	20% вероятность на 10 секунд повысить скорость атаки на 18%.
+30074	Выстрел	10100	icon_skills.cannonshot_tex	Стремительный выстрел	icon_crest.e_crestactiveattackspeedup_tex	40% вероятность на 10 секунд повысить скорость атаки на 18%.
 30075	Рассекающий луч	430100	icon_skills.arcanebeam_tex	Символ пробуждения	icon_crest.e_crestpassiveattackup_tex	Повышает урон от умения на 7%.
 31000	Серия ударов	10100	icon_skills.comboattack01_tex	Усиленная серия ударов	icon_crest.e_crestpassiveattackup_tex	+20% к наносимому умением урону.
 31001	Серия ударов	10100	icon_skills.comboattack01_tex	Блистательная серия ударов	icon_crest.e_crestpassivemprecoveryup_tex	Увеличивает количество восстанавливаемых МР на 15% при поражении цели.
 31002	Серия ударов	10100	icon_skills.comboattack01_tex	Быстрая серия ударов	icon_crest.e_crestactiveattackspeedup_tex	10% вероятность на 10 секунд повысить скорость атаки на 15%.
 31003	Сильный удар	20100	icon_skills.smashattack02_tex	Лихой сильный удар	icon_crest.e_crestpassiveattackup_tex	+20% к наносимому умением урону.
-31004	Сильный удар	20100	icon_skills.smashattack02_tex	Лихой сильный удар	icon_crest.e_crestnextskillattackup_tex	Идеальный блок с вероятностью 60% на 6 сек. активирует эффект, повышает урона умений на 25%.
+31004	Сильный удар	20100	icon_skills.smashattack02_tex	Лихой сильный удар	icon_crest.e_crestnextskillattackup_tex	Идеальный блок с вероятностью 100% на 6 сек. активирует эффект, повышает урона умений на 15%.
 31005	Удар ногой с разворота	70100	icon_skills.upperkick_tex	Усиленный удар ногой с разворота	icon_crest.e_crestnextskillattackup_tex	При поражении цели с вероятностью в 100% увеличивает урон от всех умений на 10% на 3 сек.
-31006	Удар ногой с разворота	70100	icon_skills.upperkick_tex	Несокрушимый удар ногой с разворота	icon_crest.e_crestactivedefenceup_tex	Если использовать умение Серия взрывных ударов/Смертельный удар/Мощный удар в течение 5 секунд после использования этого умения, вы получаете эффект защиты от ударов спереди.
+31006	Удар ногой с разворота	70100	icon_skills.upperkick_tex	Несокрушимый удар ногой с разворота	icon_crest.e_crestactivedefenceup_tex	Если использовать умение Серия взрывных ударов/Смертельный удар/Мощный удар в течение 5 секунд после использования этого умения, вы получаете эффект защиты от ударов спереди. Не работает под эффектом 'Аномалия'
 31007	Удар ногой с разворота	70100	icon_skills.upperkick_tex	Стремительный удар ногой с разворота	icon_crest.e_crestpassivecooltimedown_tex	Снижает время перезарядки умения на 15%.
 31008	Яростный бросок	30100	icon_skills.dragonrisingblow_tex	Блистательный яростный бросок	icon_crest.e_creststrecover_tex	В случае успешной атаки восстанавливает 50% ярости
 31009	Сильный удар о землю	40100	icon_skills.poundonground_tex	Блистательный сильный удар о землю	icon_crest.e_creststrecover_tex	С каждым ударом восстанавливает 3% ярости.
@@ -941,7 +941,7 @@
 31060	Сильный удар	20100	icon_skills.smashattack02_tex	Лихой сильный удар	icon_crest.e_crestpassiveattackup_tex	+30% к наносимому умением урону.
 31061	Контрудар	100100	icon_skills.counterattack2_tex	Усиленный контрудар	icon_crest.e_crestpassiveattackup_tex	+30% к наносимому умением урону.
 31062	Яростный удар сверху	170100	icon_skills.dashattack_tex	Усиленый яростный удар сверху	icon_crest.e_crestpassiveattackup_tex	+20% к наносимому умением урону.
-31063	Яростный удар сверху	170100	icon_skills.dashattack_tex	Восстанавливающий яростный удар сверху	icon_crest.e_crestpassivehpheal_tex	При каждом ударе восстанавливает 1,5% HP.
+31063	Яростный удар сверху	170100	icon_skills.dashattack_tex	Восстанавливающий яростный удар сверху	icon_crest.e_crestpassivehpheal_tex	При каждом ударе восстанавливает 1.5% HP.
 31064	Серия ударов	10100	icon_skills.comboattack01_tex	Усиленная серия ударов	icon_crest.e_crestpassiveattackup_tex	+25% к наносимому умением урону.
 31065	Мгновенный прорыв	400100	icon_skills.instancerush_tex	Символ стремительности	icon_crest.e_crestpassivecooltimedown_tex	-20% к времени перезарядки.
 31066	Сильный удар	20100	icon_skills.smashattack02_tex	Режущий сильный удар	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
@@ -994,7 +994,7 @@
 32042	Обманный маневр	70100	icon_skills.c12_catchback	Символ возможностей	icon_crest.e_crestactivecooltimereset_tex	В случае успешной атаки монстра с вероятностью 50% сбрасывает время перезарядки умения "Двойной удар".
 32043	Тепловой удар	80100	icon_skills.c12_flamestrike	Режущий тепловой удар	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
 32044	Тройной удар	120100	icon_skills.c12_airstepstrike	Усиленный тройной удар	icon_crest.e_crestnextskillattackup_tex	На 30% повышает урон умения "Удар наотмашь".
-32045	Тройной удар	120100	icon_skills.c12_airstepstrike	Режущий тройной удар	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
+32045	Тройной удар	120100	icon_skills.c12_airstepstrike	Режущий тройной удар	icon_crest.e_crestpassivecriticalup_tex	+215% к вероятности нанесения критического удара.
 32046	Удар наотмашь	130100	icon_skills.c12_rotateslash	Усиленный удар наотмашь	icon_crest.e_crestpassiveattackup_tex	Повышает урон от умения на 25%.
 32047	Двойной удар	140100	icon_skills.c12_twinslash	Усиленный двойной удар	icon_crest.e_crestnextskillattackup_tex	На 30% повышает урон умения "Тройной удар".
 32048	Двойной удар	140100	icon_skills.c12_twinslash	Режущий двойной удар	icon_crest.e_crestpassivecriticalup_tex	Удваивает вероятность нанесения критического удара.
@@ -1018,7 +1018,7 @@
 32066	Молниеносный выпад	220100	icon_skills.chakraemission_tex	Символ пробуждения	icon_crest.e_crestpassiveattackup_tex	Повышает урон от умения на 12%.
 33000	Трагедия	10100	icon_skills.combo_tex	Усиленная трагедия	icon_crest.e_crestpassiveattackup_tex	+20% к урону от умения.
 33001	Трагедия	10100	icon_skills.combo_tex	Блистательная трагедия	icon_crest.e_crestpassivemprecoveryup_tex	+15% к количеству восстанавливаемых MP при поражении цели.
-33002	Трагедия	10100	icon_skills.combo_tex	Стремительная трагедия	icon_crest.e_crestactiveattackspeedup_tex	10% вероятность на 10 секунд повысить скорость атаки на 15%.
+33002	Трагедия	10100	icon_skills.combo_tex	Стремительная трагедия	icon_crest.e_crestactiveattackspeedup_tex	30% вероятность на 10 секунд повысить скорость атаки на 15%.
 33003	Двойной размах	20100	icon_skills.fatalshot_tex	Лихой двойной размах	icon_crest.e_crestnextskillattackup_tex	При использовании умения "Импульс" в цепочке - его урон повышается на 25%.
 33004	Двойной размах	20100	icon_skills.fatalshot_tex	Стремительный двойной размах	icon_crest.e_crestpassivecooltimedown_tex	-20% к времени перезарядки.
 33005	Разлив лунного света	30100	icon_skills.throwglave_tex	Усиленный разлив лунного света	icon_crest.e_crestpassiveattackup_tex	+20% к урону от умения.
@@ -1057,7 +1057,7 @@
 33038	Ответный удар	180100	icon_skills.risingattack_tex	Усиленный ответный удар	icon_crest.e_crestpassiveattackup_tex	+20% к урону от умения.
 33039	Ответный удар	180100	icon_skills.risingattack_tex	Стремительный ответный удар	icon_crest.e_crestpassivecooltimedown_tex	-20% к времени перезарядки.
 33040	Лунное сияние	190100	icon_skills.moonlight_tex	Стремительное лунное сияние	icon_crest.e_crestpassivecooltimedown_tex	-20% к времени перезарядки.
-33041	Притяжение луны	210100	icon_skills.moongravity_tex	Усиленное притяжение луны I 	icon_crest.e_crestnextskillattackup_tex	При использовании умения "Отблеск лунного света" в цепочке - его урон повышается на 25%.
+33041	Притяжение луны	210100	icon_skills.moongravity_tex	Усиленное притяжение луны I	icon_crest.e_crestnextskillattackup_tex	При использовании умения "Отблеск лунного света" в цепочке - его урон повышается на 25%.
 33042	Трагедия	10100	icon_skills.combo_tex	Усиленная трагедия	icon_crest.e_crestpassiveattackup_tex	+25% к урону от умения.
 33043	Двойной размах	20100	icon_skills.fatalshot_tex	Стремительный двойной размах	icon_crest.e_crestpassivecooltimedown_tex	-25% к времени перезарядки.
 33045	Лунный прыжок	40100	icon_skills.dashcut_tex	Усиленный лунный прыжок	icon_crest.e_crestpassiveattackup_tex	+25% к урону от умения.

@@ -6982,10 +6982,10 @@
 149586	Common	Common	Common	Костюмы животных: Ящик "Котенок" - 1 день			icon_items.gift_box01_tex
 149587	Common	Common	Common	Костюмы животных: Ящик "Панда" - 1 день			icon_items.gift_box01_tex
 149588	Common	Common	Common	Костюмы животных: Ящик "Енот" - 1 день			icon_items.gift_box01_tex
-190039	Common	Common	Common	Anti-Tank Mine			icon_items.snowball_tex
-190041	Common	Common	Common	Anti-Tank Slush Mine			icon_skills.fireball_tex
-190043	Common	Common	Common	Anti-Tank Ice Mine			icon_items.snowball_large_tex
-190045	Common	Common	Common	Tank Suicidal Landmine			icon_items.snowball_large_tex
+190039	Common	Common	Common	Anti-Tank Mine			icon_skills.explosiontrap_tex
+190041	Common	Common	Common	Lightning Mine			icon_skills.webtrap_tex
+190043	Common	Common	Common	Thunder Mine			icon_skills.paralysistrap_tex
+190045	Common	Common	Common	Suicide Soldier			icon_items.bomb1_tex
 190046	Common	Common	Common	Suicide Bomber			icon_skills.voidtrap_tex
 200001	Common	Common	Common	Outlaw Declaration			icon_skills.declare_of_pk_tex
 200002	Common	Common	Common	Outlaw Declaration			icon_skills.declare_of_pk_tex
@@ -7486,8 +7486,8 @@
 1701276	Common	Common	Common	Summon: Snowball Giant Snowman			icon_skills.vehicle_snowman_tex
 1701277	Common	Common	Common	Summon: Santa Kumas			icon_skills.vehicle_kumas_a_tex
 1701279	Common	Common	Common	Summon: Rudolf the Giant Snowman			icon_skills.vehicle_snowman_tex
-2000001	Common	Common	Common	Azart Disguise Kit (Female)			icon_items.rare_potion11_tex
-2000002	Common	Common	Common	Azart Disguise Kit (Male)			icon_items.rare_potion11_tex
+2000001	Common	Common	Common	Take off Azart disguise			icon_items.rare_potion11_tex
+2000002	Common	Common	Common	Take off Azart disguise			icon_items.rare_potion11_tex
 2222537	Common	Common	Common	Summon: Lupus Aurum			icon_skills.trans_lion_wolf_gold_tex
 2222538	Common	Common	Common	Summon: Lupus Aeris			icon_skills.trans_lion_wolf_gold_tex
 2222539	Common	Common	Common	Summon: Lupus Noctus			icon_skills.trans_lion_wolf_black_tex
@@ -7761,8 +7761,8 @@
 8110013	Common	Common	Common	Token of Friendship: Level 40 Friend			icon_items.kaia_presentbox_tex
 8110014	Common	Common	Common	Token of Friendship: Level 50 Friend			icon_items.gold_kaia_presentbox_tex
 8110015	Common	Common	Common	Token of Friendship: Level 60 Friend			icon_items.presentbox2_tex
-8110016	Common	Common	Common	Token of Friendship: Level 65 Friend			icon_items.presentbox1_tex
-8400010	Common	Common	Common	Noctenium Infusion			icon_items.union_supplies5_tex
+8110016	Common	Common	Common	Token of Friendship: Level 70 Friend			icon_items.presentbox1_tex
+8400010	Common	Common	Common	Activate Noctenium Infusion			icon_items.union_supplies5_tex
 8400020	Common	Common	Common	Summon: Fortuna			icon_skills.horse_lord_c_tex
 8400030	Common	Common	Common	Summon: Fides			icon_skills.horse_lord_a_tex
 8400040	Common	Common	Common	Summon: Virtus			icon_skills.horse_lord_b_tex
@@ -10389,9 +10389,9 @@
 17600064	Common	Common	Common	Fire Elemental Costume Box			icon_items.premiumbox_dress3_tex
 17600065	Common	Common	Common	Lightning Elemental Costume Box			icon_items.premiumbox_dress3_tex
 17600066	Common	Common	Common	April Fool's Day Weapon Box			icon_items.gift_box04_tex
-17600067	Common	Common	Common	[Asura] Honey Honey 1			icon_items.gift_box04_tex
-17600068	Common	Common	Common	[Asura] Honey Honey 2			icon_items.gift_box04_tex
-17600069	Common	Common	Common	[Asura] Honey Honey 3			icon_items.gift_box04_tex
+17600067	Common	Common	Common	[Asura] Blue Honey			icon_items.gift_box04_tex
+17600068	Common	Common	Common	[Asura] Red Honey			icon_items.gift_box04_tex
+17600069	Common	Common	Common	[Asura] Red Heart Honey			icon_items.gift_box04_tex
 17600070	Common	Common	Common	[Asura] Smart Box: Witch Hunter			icon_items.gift_box04_tex
 18206000	Common	Common	Common	Firebase Exodor Teleport Scroll			icon_items.townrecall_tex
 18306001	Common	Common	Common	Amadjuak Trading Post Teleport Scroll			icon_items.townrecall_tex
@@ -12064,31 +12064,31 @@
 19002598	Common	Common	Common	Smart Box: Shandra Manaya's Armor (7 Days)			icon_items.gift_box04_tex
 19002599	Common	Common	Common	Smart Box: Shandra Manaya's Armor			icon_items.gift_box04_tex
 19002600	Common	Common	Common	Smart Box: Shandra Manaya's Armor			icon_items.gift_box04_tex
-19002601	Common	Common	Common	Smart Box: Shandra Manaya's Armor (not tradeable)			icon_items.premiumbox_weapon1_tex
-19002625	Common	Common	Common	Smart Box: Dyeable Master Cat Burglar (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002626	Common	Common	Common	Smart Box: Dyeable Master Cat Burglar (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002601	Common	Common	Common	Smart Box: Shandra Manaya's Armor (not tradable)			icon_items.premiumbox_weapon1_tex
+19002625	Common	Common	Common	Smart Box: Dyeable Master Cat Burglar (7 Days, not tradable)			icon_items.gift_box04_tex
+19002626	Common	Common	Common	Smart Box: Dyeable Master Cat Burglar (Permanent, not tradable)			icon_items.gift_box04_tex
 19002627	Common	Common	Common	Smart Box: Dyeable Master Cat Burglar (Permanent)			icon_items.gift_box04_tex
-19002628	Common	Common	Common	Smart Box: Master Cat Burglar (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002629	Common	Common	Common	Smart Box: Master Cat Burglar (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002628	Common	Common	Common	Smart Box: Master Cat Burglar (7 Days, not tradable)			icon_items.gift_box04_tex
+19002629	Common	Common	Common	Smart Box: Master Cat Burglar (Permanent, not tradable)			icon_items.gift_box04_tex
 19002630	Common	Common	Common	Smart Box: Master Cat Burglar (Permanent)			icon_items.gift_box04_tex
-19002631	Common	Common	Common	Smart Box: Cat Burglar (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002632	Common	Common	Common	Smart Box: Cat Burglar (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002631	Common	Common	Common	Smart Box: Cat Burglar (7 Days, not tradable)			icon_items.gift_box04_tex
+19002632	Common	Common	Common	Smart Box: Cat Burglar (Permanent, not tradable)			icon_items.gift_box04_tex
 19002633	Common	Common	Common	Smart Box: Cat Burglar (Permanent)			icon_items.gift_box04_tex
-19002634	Common	Common	Common	Smart Box: Spectral Phantadragon Hood (7 Days, not tradeable)			icon_items.gift_box04_tex
+19002634	Common	Common	Common	Smart Box: Spectral Phantadragon Hood (7 Days, not tradable)			icon_items.gift_box04_tex
 19002635	Common	Common	Common	Smart Box: Spectral Phantadragon Hood (Permanent)			icon_items.gift_box04_tex
-19002636	Common	Common	Common	Smart Box: Spectral Dragon Hood (7 Days, not tradeable)			icon_items.gift_box04_tex
+19002636	Common	Common	Common	Smart Box: Spectral Dragon Hood (7 Days, not tradable)			icon_items.gift_box04_tex
 19002637	Common	Common	Common	Smart Box: Spectral Dragon Hood (Permanent)			icon_items.gift_box04_tex
-19002638	Common	Common	Common	Smart Box: Dyeable Spectral Phantadragon Armor (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002639	Common	Common	Common	Smart Box: Dyeable Spectral Phantadragon Armor (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002638	Common	Common	Common	Smart Box: Dyeable Spectral Phantadragon Armor (7 Days, not tradable)			icon_items.gift_box04_tex
+19002639	Common	Common	Common	Smart Box: Dyeable Spectral Phantadragon Armor (Permanent, not tradable)			icon_items.gift_box04_tex
 19002640	Common	Common	Common	Smart Box: Dyeable Spectral Phantadragon Armor (Permanent)			icon_items.gift_box04_tex
-19002641	Common	Common	Common	Smart Box: Spectral Phantadragon Armor (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002642	Common	Common	Common	Smart Box: Spectral Phantadragon Armor (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002641	Common	Common	Common	Smart Box: Spectral Phantadragon Armor (7 Days, not tradable)			icon_items.gift_box04_tex
+19002642	Common	Common	Common	Smart Box: Spectral Phantadragon Armor (Permanent, not tradable)			icon_items.gift_box04_tex
 19002643	Common	Common	Common	Smart Box: Spectral Phantadragon Armor (Permanent)			icon_items.gift_box04_tex
-19002644	Common	Common	Common	Smart Box: Spectral Dragon Armor (7 Days, not tradeable)			icon_items.gift_box04_tex
-19002645	Common	Common	Common	Smart Box: Spectral Dragon Armor (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002644	Common	Common	Common	Smart Box: Spectral Dragon Armor (7 Days, not tradable)			icon_items.gift_box04_tex
+19002645	Common	Common	Common	Smart Box: Spectral Dragon Armor (Permanent, not tradable)			icon_items.gift_box04_tex
 19002646	Common	Common	Common	Smart Box: Spectral Dragon Armor (Permanent)			icon_items.gift_box04_tex
 19002647	Common	Common	Common	Smart Box: Kitty Weapon (7 Days)			icon_items.gift_box04_tex
-19002648	Common	Common	Common	Smart Box: Kitty Weapon (Permanent, not tradeable)			icon_items.gift_box04_tex
+19002648	Common	Common	Common	Smart Box: Kitty Weapon (Permanent, not tradable)			icon_items.gift_box04_tex
 19002649	Common	Common	Common	Smart Box: Kitty Weapon (Permanent)			icon_items.gift_box04_tex
 19002655	Common	Common	Common	Smart Box: Dyeable Kashmir Cardigan			icon_items.gift_box03_tex
 19002656	Common	Common	Common	Smart Box: Mint Vintage Cardigan			icon_items.gift_box03_tex
@@ -12733,7 +12733,7 @@
 60160112	Common	Common	Common	Charming Campfire			icon_items.campfire03_tex
 60193023	Common	Common	Common	Anniversary Gift			icon_items.gift_box03_tex
 60193024	Common	Common	Common	Anniversary Gift			icon_items.gift_box03_tex
-60193025	Common	Common	Common	미니게임 스킬 테스트용			icon_items.petrolbomb_tex
+60193025	Common	Common	Common	Kick			icon_equipments.acc_025a_tex
 60193026	Common	Common	Common	Pig Pheromone			icon_equipments.acc_025a_tex
 60193027	Common	Common	Common	Drum Beat			icon_equipments.acc_025a_tex
 60193033	Common	Common	Common	Staff of Metamorphosis			icon_equipments.blood_staff_tex
@@ -13197,9 +13197,9 @@
 60401317	Common	Common	Common	Darkan's Green Wings			icon_status.descentofdarkness2_tex
 60401319	Common	Common	Common	Darkan's Black Wings			icon_status.descentofdarkness3_tex
 60401321	Common	Common	Common	Darkan's Pink Wings			icon_status.descentofdarkness4_tex
-60401323	Common	Common	Common	Moon Lotus Aura			icon_skills.purifyshot_tex
+60401323	Common	Common	Common	Moon Lotus Aura			icon_skills.wood_soul_tex
 60401324	Common	Common	Common	Star Lotus Blessing			icon_skills.purifyshot_tex
-60401326	Common	Common	Common	Moonlight Lotus Blessing			icon_skills.purifyshot_tex
+60401326	Common	Common	Common	Moon Lotus Blessing			icon_skills.purifyshot_tex
 60401400	Common	Common	Common	Firework (Exclamation Point)			icon_items.fireworks_ding_exclam_tex
 60401401	Common	Common	Common	Firework (Heart)			icon_items.fireworks_ding_heart_tex
 60401402	Common	Common	Common	Firework (Question Mark)			icon_items.fireworks_ding_question_tex
@@ -13552,8 +13552,8 @@
 61100003	Common	Common	Common	Minor Battle Solution			icon_items.add_extract_potion_1_tex
 61100004	Common	Common	Common	Major Battle Solution			icon_items.add_extract_potion_1_tex
 61100005	Common	Common	Common	Prime Battle Solution			icon_items.add_extract_potion_1_tex
-61100006	Common	Common	Common	Multi-Nostrum			icon_new.potions.crit_multinostrum_tex
-61100007	Common	Common	Common	Multi-Nostrum: Power			icon_new.potions.power_multinostrum_tex
+61100006	Common	Common	Common	Multi-Nostrum (Crit Factor)			icon_items.hmp_durable_potion_level_57_tex
+61100007	Common	Common	Common	Multi-Nostrum (Power)			icon_items.hmp_durable_potion_level_57_tex
 61100920	Common	Common	Common	Uncommon Noctenium Elixir			icon_items.noctan_tex
 61100921	Common	Common	Common	Rare Noctenium Elixir			icon_items.noctan_tex
 61100922	Common	Common	Common	Superior Noctenium Elixir			icon_items.noctan_tex
@@ -13619,15 +13619,15 @@
 61121418	Common	Common	Common	[Event] Sealed Land Champion Medal			icon_items.icon_valkion_medal_tex
 61121419	Common	Common	Common	Packed Gift Box			icon_items.premiumbox_dress4_tex
 61121420	Common	Common	Common	Small Gift Box			icon_items.premiumbox_dress3_tex
-61121421	Common	Common	Common	Old Gift Box			icon_items.premiumbox_dress1_tex
-61121422	Common	Common	Common	'Stylish Winter Outfit (Dyable)' Box			icon_items.gift_box03_tex
-61121424	Common	Common	Common	[Tradeable] 3x Shape Changer - Transformation Pearl (for 2013, 2014 Swimwear)			icon_items.gift_box04_tex
+61121421	Common	Common	Common	Stylish Winter Outfit Box			icon_new.maskofshadows.boxofshadows_tex
+61121422	Common	Common	Common	Dyeable Stylish Winter Outfit Box			icon_new.maskofshadows.boxofshadows_tex
+61121424	Common	Common	Common	[Tradable] 3x Shape Changer - Transformation Pearl (for 2013, 2014 Swimwear)			icon_items.gift_box04_tex
 61121426	Common	Common	Common	Asgard Gold Armor Chest			icon_items.dragon_box03_tex
-61121427	Common	Common	Common	Smart Box: Atlantean Lord's Armor Chest (not tradeable)			icon_items.premiumbox_etc4_tex
+61121427	Common	Common	Common	Smart Box: Atlantean Lord's Armor Chest (not tradable)			icon_items.premiumbox_etc4_tex
 61121429	Common	Common	Common	Smart Box: Iskario's Armor Box (Rare)			icon_items.dragon_box03_tex
 61121430	Common	Common	Common	Smart Box: Iskario's Armor Box			icon_items.dragon_box02_tex
 61121431	Common	Common	Common	Smart Box: Iskario's Armor Box (Dyeable)			icon_items.dragon_box01_tex
-61121432	Common	Common	Common	Smart Box: Iskario's Armor Box (Not Tradeable)			icon_items.dragon_box02_tex
+61121432	Common	Common	Common	Smart Box: Iskario's Armor Box (Not Tradable)			icon_items.dragon_box02_tex
 61121442	Common	Common	Common	Asgard Steel Armor Chest			icon_items.dragon_box03_tex
 61180000	Common	Common	Common	Recovery Capsule			icon_items.potion1_tex
 61180100	Common	Common	Common	Arun's Vitae I Mote			icon_items.potion1_tex
@@ -13649,10 +13649,10 @@
 61900000	Common	Common	Common	Snowball			icon_items.snowball_tex
 61900002	Common	Common	Common	Flameball			icon_skills.fireball_tex
 61900004	Common	Common	Common	Ice Trap			icon_items.snowball_large_tex
-61900007	Common	Common	Common	Green Wintera Scarf			icon_items.snowmangreen_scroll_tex
-61900008	Common	Common	Common	Yellow Wintera Scarf			icon_items.snowmanyellow_scroll_tex
-61900009	Common	Common	Common	Blue Wintera Scarf			icon_items.snowmanblue_scroll_tex
-61900010	Common	Common	Common	Red Wintera Scarf			icon_items.snowman_scroll_tex
+61900007	Common	Common	Common	Transformation: Green Wintera Snowman			icon_items.snowmangreen_scroll_tex
+61900008	Common	Common	Common	Transformation: Yellow Wintera Snowman			icon_items.snowmanyellow_scroll_tex
+61900009	Common	Common	Common	Transformation: Blue Wintera Snowman			icon_items.snowmanblue_scroll_tex
+61900010	Common	Common	Common	Transformation: Red Wintera Snowman			icon_items.snowman_scroll_tex
 61900011	Common	Common	Common	30% XP Boost (5 hours)			icon_items.f2p_xpbooster_tex
 61900012	Common	Common	Common	30% XP Boost (10 hours)			icon_items.f2p_xpbooster_tex
 61900013	Common	Common	Common	30% XP Boost (30 hours)			icon_items.f2p_xpbooster_tex
@@ -14102,10 +14102,10 @@
 61905916	Common	Common	Common	Highwatch Valkyrie Gear			icon_items.gift_box03_tex
 61905917	Common	Common	Common	Arx Umbra Valkyrie Gear			icon_items.gift_box03_tex
 61905918	Common	Common	Common	Valkyrie's Plunder Glyph Box			icon_items.glaiver_tresurebox_silyuka_tex
-61905920	Common	Common	Common	Underwear 'Secret harmony' crate			icon_new.maskofshadows.boxofshadows_tex
+61905920	Common	Common	Common	Secret Harmony Underwear Box			icon_new.maskofshadows.boxofshadows_tex
 61905923	Common	Common	Common	Smart Box: Noble Sky Dragon (Dyeable)			icon_items.gift_box03_tex
-61985010	Common	Common	Common	Expiring Anthrozombie Elixir (1 hour)			icon_items.rare_potion11_tex
-61985011	Common	Common	Common	Expiring Gynozombie Elixir (1 hour)			icon_items.rare_potion11_tex
+61985010	Common	Common	Common	Un-zombify			icon_items.rare_potion11_tex
+61985011	Common	Common	Common	Un-zombify			icon_items.rare_potion11_tex
 62000001	Common	Common	Common	Velik's Horn			
 62000050	Common	Common	Common	Canephora Potion			icon_items.rare_potion11_tex
 62000051	Common	Common	Common	Strong Canephora Potion			icon_items.rare_potion11_tex
@@ -14236,7 +14236,7 @@
 65000511	Common	Common	Common	Marrow Brooch			icon_items.brooch_vergos_tex
 65000512	Common	Common	Common	Powerful Goddess's Brooch			icon_items.parts_magicweaponc8_tex
 65000513	Common	Common	Common	Chroas's Brooch			icon_items.cachebar_wings_brooch_tex
-65000514	Common	Common	Common	Annihilation Brooch			icon_new.broochphys_tex
+65000514	Common	Common	Common	Annihilation Brooch			icon_items.brooch_blacksun_tex
 65000600	Common	Common	Common	Quickcarve Brooch			icon_items.goddess_brooch_tex
 65000601	Common	Common	Common	Simple Quickcarve Brooch			icon_items.goddess_brooch_tex
 65000650	Common	Common	Common	Grounding Brooch			icon_items.goddess_brooch_tex
@@ -14247,8 +14247,8 @@
 96000833	Common	Common	Common	Smart Box: Glass Weapon			icon_items.premiumbox_weapon4_tex
 96000834	Common	Common	Common	Smart Box: Stylish Black Satin Underwear			icon_items.gift_box03_tex
 96000835	Common	Common	Common	Smart Box: Stylish White Satin Underwear			icon_items.gift_box03_tex
-96000836	Common	Common	Common	Smart Box: Festive Winter Outfit			icon_items.gift_box04_tex
-96000837	Common	Common	Common	Smart Box: Bright Winter Outfit			icon_items.gift_box04_tex
+96000836	Common	Common	Common	Smart Box: Festive Winter Outfit			icon_items.premiumbox_weapon4_tex
+96000837	Common	Common	Common	Smart Box: Bright Winter Outfit			icon_items.premiumbox_weapon4_tex
 96000838	Common	Common	Common	Smart Box: Stylish Tropical Underwear 'I Have Paws!'			icon_items.gift_box03_tex
 96000839	Common	Common	Common	Smart Box: Stylish Black Underwear 'I Have Paws!'			icon_items.gift_box03_tex
 96000840	Common	Common	Common	Smart Box: Stylish Light Sports Underwear			icon_items.gift_box03_tex
@@ -14257,7 +14257,7 @@
 96000843	Common	Common	Common	Smart Box: Stylish Silk Underwear 'White Sand'			icon_items.gift_box03_tex
 96000844	Common	Common	Common	Smart Box: Stylish Classic Comfort Underwear			icon_items.gift_box03_tex
 96000845	Common	Common	Common	Smart Box: Stylish Classic Silk Underwear			icon_items.gift_box03_tex
-96000846	Common	Common	Common	Smart Box: Stylish Silk Underwear 'Kzarka Midnight'			icon_items.gift_box03_tex
+96000846	Common	Common	Common	Smart Box: Stylish Silk Kzarka Midnight Underwear			icon_items.gift_box03_tex
 96000847	Common	Common	Common	Smart Box: Stylish Dark Core Underwear			icon_items.gift_box03_tex
 98245060	Common	Common	Common	Skill: Ancient Pink Phoenix			icon_skills.vehicle_phoenix_pink_tex
 98245061	Common	Common	Common	Skill: Ancient White Phoenix			icon_skills.vehicle_phoenix_white_tex
@@ -14280,3 +14280,598 @@
 99910030	Common	Common	Common	Scroll of Ally Resurrection			icon_skills.resurrect_tex
 99910031	Common	Common	Common	Reincarnation Scroll			icon_skills.autoresurrect_tex
 99910032	Common	Common	Common	Ally Summoning Scroll			icon_skills.recallfriend_tex
+200201	Common	Common	Berserker	Infuriate	False		icon_skills.provokerage_tex
+61401324	Common	Common	Common	Star Lotus Aura	False		icon_skills.lotusflower_soul_tex
+122002	Common	Common	Common	Riding Skill: Aeolian Zebra	False		icon_skills.vehicle_horse_zebra_tex
+122003	Common	Common	Common	Riding Skill: Death Charger	False		icon_skills.vehicle_horse_undead_tex
+122012	Common	Common	Common	Riding Skill: Saolo	False		icon_skills.worldcupgiant_bra_tex
+122013	Common	Common	Common	Riding Skill: Paolo	False		icon_skills.worldcupgiant_bra_w_tex
+122014	Common	Common	Common	Riding Skill: Tigerinho	False		icon_skills.worldcupgiant_kor_tex
+122015	Common	Common	Common	Riding Skill: Tigeraldo	False		icon_skills.worldcupgiant_kor_w_tex
+122027	Common	Common	Common	Flying Skill: Fyrewing	False		icon_skills.vehicle_kirin_tex
+122030	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+122031	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+122032	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+122033	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+122034	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+122035	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+122036	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+122037	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+122038	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+122039	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+122040	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+122041	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+122042	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+122043	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+122044	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+122045	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+122046	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+122047	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+122048	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+122049	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+122050	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+122051	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122052	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122053	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122054	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122055	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122056	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122057	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122058	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122059	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122060	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122061	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122062	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122063	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122064	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122065	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122066	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_a_tex
+122067	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122068	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122069	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122070	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+122071	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122072	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122073	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122074	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_c_tex
+122075	Common	Common	Common	Riding Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+122076	Common	Common	Common	Riding Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+122077	Common	Common	Common	Riding Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+122078	Common	Common	Common	Riding Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+122079	Common	Common	Common	Riding Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+122080	Common	Common	Common	Riding Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+122081	Common	Common	Common	Riding Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+122082	Common	Common	Common	Riding Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+122083	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+122084	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+122085	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+122086	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+122087	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+122088	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+122089	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+122095	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+122096	Common	Common	Common	Riding Skill: Almighty Emerald Tail	False		icon_skills.ookami_green_tex
+122097	Common	Common	Common	Riding Skill: Almighty Obsidian Tail	False		icon_skills.ookami_black_tex
+122098	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+122099	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+122100	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+122101	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+122102	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+122103	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+122104	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+122105	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+122106	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+122107	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+122108	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+122109	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+122110	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+122111	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+122112	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+122113	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+122114	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+122115	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+122116	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+122117	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+122118	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+122119	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+122120	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+122121	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+122122	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+122123	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+122124	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+122125	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+122126	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+122127	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+122128	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+122129	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+122130	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+122131	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+122132	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+122133	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+122134	Common	Common	Common	Riding Skill: Blue Gokart	False		icon_skills.vehicle_nx_kart_a_01_tex
+122135	Common	Common	Common	Riding Skill: Red Gokart	False		icon_skills.vehicle_nx_kart_a_02_tex
+122136	Common	Common	Common	Riding Skill: Green Gokart	False		icon_skills.vehicle_nx_kart_a_03_tex
+122137	Common	Common	Common	Riding Skill: Yellow Gokart	False		icon_skills.vehicle_nx_kart_a_04_tex
+122138	Common	Common	Common	Riding Skill: Blue Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_01_tex
+122139	Common	Common	Common	Riding Skill: Pink Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_02_tex
+122140	Common	Common	Common	Riding Skill: Yellow Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_03_tex
+122141	Common	Common	Common	Riding Skill: Green Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_04_tex
+122142	Common	Common	Common	Riding Skill: Blue Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_01_tex
+122143	Common	Common	Common	Riding Skill: Red Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_02_tex
+122144	Common	Common	Common	Riding Skill: Black Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_03_tex
+122145	Common	Common	Common	Riding Skill: Purple Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_04_tex
+122146	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+122147	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+122148	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+122149	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+122150	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+122151	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+122152	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+122153	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+122154	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+122155	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+122156	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+122157	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+122158	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+122159	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+122160	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+122161	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+122162	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+122163	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+122164	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+122165	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+122166	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+122167	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+122168	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+122169	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+122170	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+122171	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+122172	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+122173	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+122174	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+122175	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+122176	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+122177	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+122178	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+122179	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+122180	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+122181	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+122182	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+122183	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+122184	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+122185	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122186	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122187	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122188	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122189	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122190	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122191	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122192	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122193	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122194	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122195	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122196	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122197	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122198	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122199	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122200	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122201	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122202	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122203	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122204	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122205	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122206	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122207	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122208	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+122209	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122210	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122211	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122212	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+122213	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122214	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122215	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122216	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+122217	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122218	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122219	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122220	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+122221	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122222	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122223	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122224	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+122225	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+122226	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+122227	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+122228	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+122229	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+122230	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+122231	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+122232	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+122233	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+122234	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+122235	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+122236	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+122237	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+122238	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+122239	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+122240	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+122241	Common	Common	Common	Flying Skill: Armored Dragon	False		icon_equipments.vehicle_dragon_a_tex
+122242	Common	Common	Common	Flying Skill: Fire Dragon	False		icon_equipments.vehicle_dragon_b_tex
+122243	Common	Common	Common	Flying Skill: Spirit Dragon	False		icon_equipments.vehicle_dragon_c_tex
+122244	Common	Common	Common	Flying Skill: Diamond Dragon	False		icon_equipments.vehicle_dragon_d_tex
+122245	Common	Common	Common	Flying Skill: Armored Dragon	False		icon_equipments.vehicle_dragon_a_tex
+122246	Common	Common	Common	Flying Skill: Fire Dragon	False		icon_equipments.vehicle_dragon_b_tex
+122247	Common	Common	Common	Flying Skill: Spirit Dragon	False		icon_equipments.vehicle_dragon_c_tex
+122248	Common	Common	Common	Flying Skill: Diamond Dragon	False		icon_equipments.vehicle_dragon_d_tex
+3366000	Common	Common	Common	Riding Skill: Paolo	False		icon_skills.worldcupgiant_bra_w_tex
+3366001	Common	Common	Common	Riding Skill: White Tigerinho	False		icon_skills.worldcupgiant_kor_w_tex
+3366026	Common	Common	Common	Flying Skill: Fyrewing	False		icon_skills.vehicle_kirin_tex
+3366027	Common	Common	Common	Flying Skill: Fyrewing	False		icon_skills.vehicle_kirin_tex
+3366028	Common	Common	Common	Flying Skill: Fyrewing	False		icon_skills.vehicle_kirin_tex
+3366029	Common	Common	Common	Flying Skill: Fyrewing	False		icon_skills.vehicle_kirin_tex
+3366033	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+3366034	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+3366035	Common	Common	Common	Riding Skill: Boneshaker	False		icon_skills.skeleton_horse_tex
+3366036	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+3366037	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+3366038	Common	Common	Common	Riding Skill: EX-TRM	False		icon_skills.steelvehicle_tex
+16000001	Common	Common	Common	Riding Skill: Lupus Obscurus	False		icon_skills.trans_lion_wolf_tex
+16000002	Common	Common	Common	Riding Skill: Lupus Obscurus	False		icon_skills.trans_lion_wolf_tex
+16000003	Common	Common	Common	Riding Skill: Lupus Obscurus	False		icon_skills.trans_lion_wolf_tex
+16000004	Common	Common	Common	Riding Skill: Lupus Obscurus	False		icon_skills.trans_lion_wolf_gold_tex
+16000005	Common	Common	Common	Riding Skill: Lupus Aeris	False		icon_skills.trans_lion_wolf_gold_tex
+16000006	Common	Common	Common	Riding Skill: Lupus Aeris	False		icon_skills.trans_lion_wolf_gold_tex
+16000007	Common	Common	Common	Riding Skill: Lupus Aurum	False		icon_skills.trans_lion_wolf_gold_tex
+16000008	Common	Common	Common	Riding Skill: Lupus Aurum	False		icon_skills.trans_lion_wolf_gold_tex
+16000009	Common	Common	Common	Riding Skill: Lupus Aurum	False		icon_skills.trans_lion_wolf_gold_tex
+16000010	Common	Common	Common	Riding Skill: Lupus Noctus	False		icon_skills.trans_lion_wolf_black_tex
+16000011	Common	Common	Common	Riding Skill: Lupus Noctus	False		icon_skills.trans_lion_wolf_black_tex
+16000012	Common	Common	Common	Riding Skill: Lupus Noctus	False		icon_skills.trans_lion_wolf_black_tex
+16000013	Common	Common	Common	Riding Skill: Lupus Argentum	False		icon_skills.trans_lion_wolf_metal_tex
+16000014	Common	Common	Common	Riding Skill: Lupus Argentum	False		icon_skills.trans_lion_wolf_metal_tex
+16000015	Common	Common	Common	Riding Skill: Lupus Argentum	False		icon_skills.trans_lion_wolf_metal_tex
+16000016	Common	Common	Common	Riding Skill: Frost Tail	False		icon_skills.ookami_tex
+16000017	Common	Common	Common	Riding Skill: Frost Tail	False		icon_skills.ookami_tex
+16000018	Common	Common	Common	Riding Skill: Ember Tail	False		icon_skills.ookami_red_tex
+16000019	Common	Common	Common	Riding Skill: Ember Tail	False		icon_skills.ookami_red_tex
+16000020	Common	Common	Common	Riding Skill: Eager Polar Bear	False		icon_skills.vehicle_bear_a_tex
+16000021	Common	Common	Common	Riding Skill: Eager Polar Bear	False		icon_skills.vehicle_bear_a_tex
+16000022	Common	Common	Common	Riding Skill: Eager Polar Bear	False		icon_skills.vehicle_bear_a_tex
+16000023	Common	Common	Common	Riding Skill: Eager Polar Bear	False		icon_skills.vehicle_bear_a_tex
+16000024	Common	Common	Common	Riding Skill: Eager Grizzly Bear	False		icon_skills.vehicle_bear_b_tex
+16000025	Common	Common	Common	Riding Skill: Eager Grizzly Bear	False		icon_skills.vehicle_bear_b_tex
+16000026	Common	Common	Common	Riding Skill: Eager Grizzly Bear	False		icon_skills.vehicle_bear_b_tex
+16000027	Common	Common	Common	Riding Skill: Eager Grizzly Bear	False		icon_skills.vehicle_bear_b_tex
+16000028	Common	Common	Common	Riding Skill: Eager Panda	False		icon_skills.vehicle_bear_c_tex
+16000029	Common	Common	Common	Riding Skill: Eager Panda	False		icon_skills.vehicle_bear_c_tex
+16000030	Common	Common	Common	Riding Skill: Eager Panda	False		icon_skills.vehicle_bear_c_tex
+16000031	Common	Common	Common	Riding Skill: Eager Panda	False		icon_skills.vehicle_bear_c_tex
+16000032	Common	Common	Common	Flying Skill: Roddie	False		icon_skills.vehicle_pig_d_gold_tex
+16000033	Common	Common	Common	Flying Skill: Roddie	False		icon_skills.vehicle_pig_d_gold_tex
+16000034	Common	Common	Common	Flying Skill: Roddie	False		icon_skills.vehicle_pig_d_gold_tex
+16000035	Common	Common	Common	Flying Skill: Roddie	False		icon_skills.vehicle_pig_d_gold_tex
+16000036	Common	Common	Common	Flying Skill: Jadewing	False		icon_skills.vehicle_kirin_green_tex
+16000037	Common	Common	Common	Flying Skill: Jadewing	False		icon_skills.vehicle_kirin_green_tex
+16000038	Common	Common	Common	Flying Skill: Jadewing	False		icon_skills.vehicle_kirin_green_tex
+16000039	Common	Common	Common	Flying Skill: Jadewing	False		icon_skills.vehicle_kirin_green_tex
+16000040	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+16000041	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+16000042	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+16000043	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+16000044	Common	Common	Common	Flying Skill: Silverwing	False		icon_skills.vehicle_kirin_silver_tex
+16000045	Common	Common	Common	Flying Skill: Silverwing	False		icon_skills.vehicle_kirin_silver_tex
+16000046	Common	Common	Common	Flying Skill: Silverwing	False		icon_skills.vehicle_kirin_silver_tex
+16000047	Common	Common	Common	Flying Skill: Silverwing	False		icon_skills.vehicle_kirin_silver_tex
+16000048	Common	Common	Common	Riding Skill: Rainbow	False		icon_skills.unicon_tex
+16000049	Common	Common	Common	Riding Skill: Rainbow	False		icon_skills.unicon_tex
+16000050	Common	Common	Common	Riding Skill: Rainbow	False		icon_skills.unicon_tex
+16000051	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+16000052	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+16000053	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+16000054	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+16000055	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+16000056	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+16000057	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+16000058	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+16000059	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+16000060	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+16000061	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+16000062	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+16000063	Common	Common	Common	Riding Skill: Sport RX800	False		icon_skills.vehicle_sportcar_b_tex
+16000064	Common	Common	Common	Riding Skill: Sport SX800	False		icon_skills.vehicle_sportcar_a_tex
+16000065	Common	Common	Common	Riding Skill: Sport GX800	False		icon_skills.vehicle_sportcar_tex
+16000066	Common	Common	Common	Riding Skill: Night Mare	False		icon_skills.horseinferno_tex
+16000067	Common	Common	Common	Riding Skill: Night Mare	False		icon_skills.horseinferno_tex
+16000068	Common	Common	Common	Riding Skill: Night Mare	False		icon_skills.horseinferno_tex
+16000069	Common	Common	Common	Flying Skill: Ebonwing	False		icon_skills.vehicle_kirin_black_tex
+16000070	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000071	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000072	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000073	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000074	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000075	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000076	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000077	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000078	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000079	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000080	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000081	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000082	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000083	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000084	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000085	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000086	Common	Common	Common	Riding Skill: Blaze	False		icon_skills.vehicle_ostrich_b_tex
+16000089	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000090	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000091	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000092	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000093	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000094	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000095	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000096	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000097	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000098	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000099	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000100	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000101	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000102	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000103	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000104	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000105	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000106	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000107	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000108	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000109	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000110	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000111	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000112	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000113	Common	Common	Common	Flying Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+16000114	Common	Common	Common	Flying Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+16000115	Common	Common	Common	Flying Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+16000116	Common	Common	Common	Flying Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+16000117	Common	Common	Common	Flying Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+16000118	Common	Common	Common	Flying Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+16000119	Common	Common	Common	Flying Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+16000120	Common	Common	Common	Flying Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+16000121	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+16000122	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+16000123	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+16000124	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+16000125	Common	Common	Common	Flying Skill: Emerald Tail	False		icon_skills.ookami_green_tex
+16000126	Common	Common	Common	Flying Skill: Obsidian Tail	False		icon_skills.ookami_black_tex
+16000127	Common	Common	Common	Riding Skill: Pixie Dreams	False		icon_skills.unicon_pink_tex
+16000128	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+16000129	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+16000130	Common	Common	Common	Riding Skill: Police Car	False		icon_skills.vehicle_policecar_tex
+16000136	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000137	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+16000138	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000139	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000140	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000141	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000142	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000143	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_b_tex
+16000144	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_b_tex
+16000145	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_b_tex
+16000146	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_b_tex
+16000147	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000148	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000149	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000150	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000151	Common	Common	Common	Riding Skill: Maki Kitty	False		icon_skills.vehicle_cat_a_tex
+16000152	Common	Common	Common	Riding Skill: Nigiri Kitty	False		icon_skills.vehicle_cat_b_tex
+16000153	Common	Common	Common	Riding Skill: Oshi Kitty	False		icon_skills.vehicle_cat_c_tex
+16000154	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+16000155	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+16000156	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+16000157	Common	Common	Common	Riding Skill: Tempersteed	False		icon_skills.vehicle_ghosthorse_a_tex
+16000158	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+16000159	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+16000160	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+16000161	Common	Common	Common	Riding Skill: Goldensteed	False		icon_skills.vehicle_ghosthorse_b_tex
+16000162	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+16000163	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+16000164	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+16000165	Common	Common	Common	Riding Skill: Ashensteed	False		icon_skills.vehicle_ghosthorse_c_tex
+16000166	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+16000167	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+16000168	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+16000169	Common	Common	Common	Riding Skill: Crimsonsteed	False		icon_skills.vehicle_ghosthorse_d_tex
+16000170	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+16000171	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+16000172	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+16000173	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+16000174	Common	Common	Common	Riding Skill: Shadowsteed	False		icon_skills.vehicle_ghosthorse_a_r_tex
+16000175	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.trans_lion_black_tex
+16000176	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.trans_lion_black_tex
+16000177	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.trans_lion_black_tex
+16000178	Common	Common	Common	Riding Skill: Terminus	False		icon_skills.argonite_horse_tex
+16000179	Common	Common	Common	Riding Skill: Terminus	False		icon_skills.argonite_horse_tex
+16000180	Common	Common	Common	Riding Skill: Terminus	False		icon_skills.argonite_horse_tex
+16000181	Common	Common	Common	Riding Skill: Jitterbug	False		icon_skills.vehicle_beetle_a_tex
+16000182	Common	Common	Common	Riding Skill: Humbug	False		icon_skills.vehicle_beetle_b_tex
+16000183	Common	Common	Common	Riding Skill: Litterbug	False		icon_skills.vehicle_beetle_c_tex
+16000184	Common	Common	Common	Riding Skill: Blue Gokart	False		icon_skills.vehicle_nx_kart_a_01_tex
+16000185	Common	Common	Common	Riding Skill: Red Gokart	False		icon_skills.vehicle_nx_kart_a_02_tex
+16000186	Common	Common	Common	Riding Skill: Green Gokart	False		icon_skills.vehicle_nx_kart_a_03_tex
+16000187	Common	Common	Common	Riding Skill: Yellow Gokart	False		icon_skills.vehicle_nx_kart_a_04_tex
+16000188	Common	Common	Common	Riding Skill: Blue Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_01_tex
+16000189	Common	Common	Common	Riding Skill: Pink Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_02_tex
+16000190	Common	Common	Common	Riding Skill: Yellow Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_03_tex
+16000191	Common	Common	Common	Riding Skill: Green Speedy Gokart	False		icon_skills.vehicle_nx_kart_c_04_tex
+16000192	Common	Common	Common	Riding Skill: Blue Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_01_tex
+16000193	Common	Common	Common	Riding Skill: Red Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_02_tex
+16000194	Common	Common	Common	Riding Skill: Black Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_03_tex
+16000195	Common	Common	Common	Riding Skill: Purple Hyper Gokart	False		icon_skills.vehicle_nx_kart_b_04_tex
+16000196	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+16000197	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+16000198	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+16000199	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_bahar_brown_tex
+16000200	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+16000201	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+16000202	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+16000203	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+16000204	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+16000205	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+16000206	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+16000207	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+16000208	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+16000209	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+16000210	Common	Common	Common	Riding Skill: Frostlion	False		icon_skills.vehicle_lion_white_tex
+16000211	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+16000212	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+16000213	Common	Common	Common	Riding Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+16000214	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+16000215	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+16000216	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_black_tex
+16000217	Common	Common	Common	Riding Skill: Smolder	False		icon_skills.vehicle_lion_bahar_brown_tex
+16000218	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+16000219	Common	Common	Common	Riding Skill: Jeweled Lion	False		icon_skills.vehicle_lion_bahar_brown_tex
+16000220	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+16000221	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+16000222	Common	Common	Common	Riding Skill: Goldmane	False		icon_skills.vehicle_lion_bahar_gold_tex
+16000223	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+16000224	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+16000225	Common	Common	Common	Riding Skill: Silvermane	False		icon_skills.vehicle_lion_bahar_silver_tex
+16000226	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+16000227	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+16000228	Common	Common	Common	Flying Skill: Pegasus	False		icon_skills.vehicle_pegasus_tex
+16000229	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+16000230	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+16000231	Common	Common	Common	Flying Skill: Tulpar	False		icon_skills.vehicle_horse_brown_tex
+16000232	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+16000233	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+16000234	Common	Common	Common	Flying Skill: Black Pegasus	False		icon_skills.vehicle_pegasus_black_tex
+16000235	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000236	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000237	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000238	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000239	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000240	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000241	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000242	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000243	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000244	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000245	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000246	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000247	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000248	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000249	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000250	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000251	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000252	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000253	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000254	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000255	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000256	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000257	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000258	Common	Common	Common	Flying Skill: Waddles	False		icon_skills.vehicle_pig_tex
+16000259	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000260	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000261	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000262	Common	Common	Common	Flying Skill: Harry Porker	False		icon_skills.vehicle_pig_a_tex
+16000263	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000264	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000265	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000266	Common	Common	Common	Flying Skill: Boss	False		icon_skills.vehicle_pig_b_tex
+16000267	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000268	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000269	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000270	Common	Common	Common	Flying Skill: Petunia	False		icon_skills.vehicle_pig_c_tex
+16000271	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000272	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000273	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000274	Common	Common	Common	Flying Skill: Road Hog	False		icon_skills.vehicle_pig_d
+16000275	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+16000276	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+16000277	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+16000278	Common	Common	Common	Flying Skill: Llara	False		icon_skills.vehicle_llama_a_tex
+16000279	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+16000280	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+16000281	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+16000282	Common	Common	Common	Flying Skill: LLewellyn	False		icon_skills.vehicle_llama_b_tex
+16000283	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+16000284	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+16000285	Common	Common	Common	Flying Skill: Llyn	False		icon_skills.vehicle_llama_c_tex
+16000286	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_c_tex
+16000287	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+16000288	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+16000289	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+16000290	Common	Common	Common	Flying Skill: Lloyd	False		icon_skills.vehicle_llama_d_tex
+16000291	Common	Common	Common	Flying Skill: Nightlion	False		icon_skills.vehicle_lion_black_01_tex
+98245025	Common	Common	Common	Primal Skill: Qinglong	False		icon_skills.vehicle_orientaldragon_b_tex
+98245027	Common	Common	Common	Primal Skill: Feilong	False		icon_skills.vehicle_orientaldragon_d_tex
+98245100	Common	Common	Common	Wisdom Skill: Heilong	False		icon_skills.vehicle_orientaldragon_black_tex
+98245167	Common	Common	Common	Wisdom Skill: Bailong	False		icon_skills.vehicle_orientaldragon_white_tex
+98245200	Common	Common	Common	Curse Skill: Shandra Manaya	False		icon_skills.vehicle_sandramanaia_a_tex
+98245201	Common	Common	Common	Curse Skill: Golden Shandra Manaya	False		icon_skills.vehicle_sandramanaia_b_tex
+98245202	Common	Common	Common	Curse Skill: Corrupted Shandra Manaya	False		icon_skills.vehicle_sandramanaia_c_tex
+98245203	Common	Common	Common	Curse Skill: Oxidized Shandra Manaya	False		icon_skills.vehicle_sandramanaia_d_tex
+98245204	Common	Common	Common	Curse Skill: Infected Shandra Manaya	False		icon_skills.vehicle_sandramanaia_e_tex
+98245210	Common	Common	Common	Primal Skill: Corrupted Shandra Manaya	False		icon_skills.vehicle_sandramanaia_c_tex
+99990000	Common	Common	Common	Emoji: Hello	False		icon_skills.hello_emoji_tex
+99990001	Common	Common	Common	Emoji: Bye	False		icon_skills.bye_emoji_tex
+99990002	Common	Common	Common	Emoji: Ready	False		icon_skills.ready_emoji_tex
+99990003	Common	Common	Common	Emoji: Sorry	False		icon_skills.sorry_emoji_tex
+99990004	Common	Common	Common	Emoji: Fine	False		icon_skills.fine_emoji_tex
+99990005	Common	Common	Common	Emoji: Wow	False		icon_skills.wow_emoji_tex
+99990006	Common	Common	Common	Emoji: Thanks for the Challenge	False		icon_skills.thanks_challenge_emoji_tex
+99990007	Common	Common	Common	Emoji: Happy	False		icon_skills.happy_emoji_tex
+99990008	Common	Common	Common	Emoji: Sad	False		icon_skills.sad_emoji_tex
+99990009	Common	Common	Common	Emoji: Angry	False		icon_skills.angry_emoji_tex
+99990010	Common	Common	Common	Emoji: Shy	False		icon_skills.shy_emoji_tex
+99990011	Common	Common	Common	Emoji: Provoke	False		icon_skills.provoke_emoji_tex
+99990012	Common	Common	Common	Emoji: Fighting	False		icon_skills.fighting_emoji_tex
+99990013	Common	Common	Common	Emoji: Go	False		icon_skills.go_emoji_tex
+99990014	Common	Common	Common	Emoji: Here	False		icon_skills.here_emoji_tex
+99990015	Common	Common	Common	Emoji: Shield	False		icon_skills.shield_emoji_tex
+99990016	Common	Common	Common	Emoji: Aggro	False		icon_skills.aggro_emoji_tex
+99990017	Common	Common	Common	Emoji: Pattern	False		icon_skills.pattern_emoji_tex
+99990018	Common	Common	Common	Emoji: Cancel	False		icon_skills.cancel_emoji_tex
+99990019	Common	Common	Common	Emoji: Faint	False		icon_skills.faint_emoji_tex
+99990020	Common	Common	Common	Emoji: Follow	False		icon_skills.follow_emoji_tex
+99990021	Common	Common	Common	Emoji: Dodge	False		icon_skills.dodge_emoji_tex
+99990022	Common	Common	Common	Emoji: Gather	False		icon_skills.gather_emoji_tex
+99990023	Common	Common	Common	Emoji: Spread	False		icon_skills.spread_emoji_tex
+99990024	Common	Common	Common	Emoji: Nostrum	False		icon_skills.nostrum_emoji_tex
+99990025	Common	Common	Common	Emoji: Wait	False		icon_skills.wait_emoji_tex
+99990026	Common	Common	Common	Emoji: Hurry	False		icon_skills.hurry_emoji_tex
+99990027	Common	Common	Common	Emoji: Cooldown	False		icon_skills.cooldown_emoji_tex
+99990028	Common	Common	Common	Emoji: MP	False		icon_skills.mp_emoji_tex
+99990029	Common	Common	Common	Emoji: Buff	False		icon_skills.buff_emoji_tex
+99990030	Common	Common	Common	Emoji: Damage	False		icon_skills.deal_emoji_tex
+99990031	Common	Common	Common	Emoji: Look at Me	False		icon_skills.lookme_emoji_tex
+99990032	Common	Common	Common	Emoji: Retry	False		icon_skills.retry_emoji_tex
+99990033	Common	Common	Common	Emoji: 1	False		icon_skills.1_emoji_tex
+99990034	Common	Common	Common	Emoji: 50	False		icon_skills.50_emoji_tex
+99990035	Common	Common	Common	Emoji: 100	False		icon_skills.100_emoji_tex
+99990036	Common	Common	Common	Emoji: Slash	False		icon_skills.slash_emoji_tex
+99990037	Common	Common	Common	Emoji: Scissors	False		icon_skills.scissors_emoji_tex
+99990038	Common	Common	Common	Emoji: Rock	False		icon_skills.rock_emoji_tex
+99990039	Common	Common	Common	Emoji: Paper	False		icon_skills.paper_emoji_tex
+99990040	Common	Common	Common	Emoji: OK	False		icon_skills.ok_emoji_tex
+99990041	Common	Common	Common	Emoji: No Idea	False		icon_skills.noidea_emoji_tex
+99990042	Common	Common	Common	Emoji: Help	False		icon_skills.help_emoji_tex
+99990043	Common	Common	Common	Emoji: Anniversary	False		icon_skills.anniversary_emoji_tex
+99990044	Common	Common	Common	Emoji: Lag	False		icon_skills.lag_emoji_tex
+99990045	Common	Common	Common	Emoji: Newbie	False		icon_skills.newbie_emoji_tex
+99990046	Common	Common	Common	Emoji: Please	False		icon_skills.please_emoji_tex
+99990047	Common	Common	Common	Emoji: Smoking	False		icon_skills.smoking_emoji_tex
+99990048	Common	Common	Common	Emoji: Toilet	False		icon_skills.wc_emoji_tex
+99990049	Common	Common	Common	Emoji: Good Job	False		icon_skills.goodjob_emoji_tex
+99990050	Common	Common	Common	Emoji: Music Note	False		icon_skills.musicnote_emoji_tex
+99990051	Common	Common	Common	Emoji: Congrats	False		icon_skills.congrats_emoji_tex
+99990052	Common	Common	Common	Emoji: Sit	False		icon_skills.sit_emoji_tex
+99990053	Common	Common	Common	Emoji: Tea	False		icon_skills.tea_emoji_tex
+99990054	Common	Common	Common	Emoji: Dog	False		icon_skills.dog_emoji_tex
+99990055	Common	Common	Common	Emoji: Good Night	False		icon_skills.goodnight_emoji_tex
+99990056	Common	Common	Common	Emoji: Tyrano Cheer	False		icon_skills.tyranocheer_emoji_tex
+99990057	Common	Common	Common	Emoji: Glory	False		icon_skills.glory_emoji_tex
+99990058	Common	Common	Common	Emoji: For You	False		icon_skills.foryou_emoji_tex
+99990059	Common	Common	Common	Emoji: Thanks	False		icon_skills.thanks_emoji_tex
+99990060	Common	Common	Common	Emoji: Good	False		icon_skills.good_emoji_tex
+61121423	Common	Common	Common	Smart Box: Noble Sky Dragon (Dyeable)			icon_new.maskofshadows.boxofshadows_tex
+65000515	Common	Common	Common	Kaia's Fury Brooch			icon_items.brooch_blacksun_tex
+99996767	Common	Common	Common	Chrono Bomb			icon_items.bomb4_tex
+99920001	Common	Common	Common	Red Wine			icon_items.redwine_tex
+99920002	Common	Common	Common	White Wine			icon_items.whitewine_tex

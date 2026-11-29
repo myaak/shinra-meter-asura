@@ -101,7 +101,7 @@
 3008	Grave of the Risen Knight
 3009	Cave of Bleak Echoes
 3010	Bestial Vale
-3011	Vanguard Outpost 
+3011	Vanguard Outpost
 3017	Antaroth's Abyss (7-person)
 3018	Dark Reach Citadel (7-person)
 3019	Grotto of Lost Souls (7-person)
@@ -123,7 +123,7 @@
 3101	Gossamer Vault
 3102	Draakon Arena
 3103	Forbidden Arena
-3104	Lumikan's Dream
+3104	Catalepticon
 3106	Killing Grounds
 3126	Corrupted Skynest (Hard)
 3131	Santa's Residence
@@ -132,7 +132,7 @@
 3201	Gossamer Vault (Hard)
 3202	Draakon Arena (Hard)
 3203	Forbidden Arena
-3204	Lumikan's Dream (Hard)
+3204	Catalepticon (Hard)
 3206	Crimson Killing Grounds
 3300	Temple of The Fallen God
 3320	Cursed Ship
@@ -221,7 +221,7 @@
 9011	Relic Hunter Outpost
 9012	Vexatus Swamp
 9013	Saravash's Ascent Entrance
-9034	Dreadspire
+9034	Exalted Dreadspire
 9044	Bahaar's Sanctum
 9054	Bathysmal Rise Entrance
 9056	Timescape (Hard)
@@ -1049,7 +1049,7 @@
 99023	Frost Reach<br>41–45
 99024	Quarantine Zone<br>44–46
 99025	Feral Valley North<br>45–46
-99026	    47–51<br><br>Ascension Valley<br><br>31–32
+99026	47–51<br><br>Ascension Valley<br><br>31–32
 99027	Serpentis Isle<br>47–51
 99028	Fyrmount<br>47–51
 99029	Darkquaver Woods<br>50–53
@@ -1537,11 +1537,11 @@
 3034006	Restricted Area: E
 3034007	Observation Room
 3035001	Velik’s Sanctum
-3036001	Sky Cruiser (Hard)
-3036002	Sky Cruiser Platform (Hard)
-3036003	Sky Cruiser Control Room (Hard)
-3036004	Sky Cruiser Engine Room (Hard)
-3036005	Sky Cruiser Deck (Hard)
+3036001	Sky Cruiser (Extreme)
+3036002	Sky Cruiser Platform (Extreme)
+3036003	Sky Cruiser Control Room (Extreme)
+3036004	Sky Cruiser Engine Room (Extreme)
+3036005	Sky Cruiser Endeavor (Extreme)
 3037000	[Training] Bahaar's Sanctum Entrance
 3037001	[Training] Bahaar's Sanctum
 3037002	[Training] Bahaar's Sanctum - Balder's Seal
@@ -1729,17 +1729,17 @@
 9031001	Akasha's Trial
 9032001	Baracos' Trial
 9033001	Krakatox's Trial
-9034001	Dreadspire Entrance
-9034002	Dreadspire: 2nd Challenge
-9034003	Dreadspire: 3rd Challenge
-9034004	Dreadspire: 4th Challenge
-9034005	Dreadspire: 5th Challenge
-9034006	Dreadspire: 6th Challenge
-9034007	Dreadspire: 7th Challenge
-9034008	Dreadspire: 8th Challenge
-9034009	Dreadspire: 9th Challenge
-9034010	Dreadspire: 10th Challenge
-9034011	Dreadspire: 1st Challenge
+9034001	Exalted Dreadspire Entrance
+9034002	Exalted Dreadspire: 2nd Challenge
+9034003	Exalted Dreadspire: 3rd Challenge
+9034004	Exalted Dreadspire: 4th Challenge
+9034005	Exalted Dreadspire: 5th Challenge
+9034006	Exalted Dreadspire: 6th Challenge
+9034007	Exalted Dreadspire: 7th Challenge
+9034008	Exalted Dreadspire: 8th Challenge
+9034009	Exalted Dreadspire: 9th Challenge
+9034010	Exalted Dreadspire: 10th Challenge
+9034011	Exalted Dreadspire: 1st Challenge
 9036001	Karascha's Lair
 9037001	Tainted Gorge Bridge
 9038001	Mysterious Jungle
@@ -1931,7 +1931,7 @@
 9126101	Allemantheia—Gates of Honor
 9128101	Kaiator—Plaza of Triumph
 9503001	Valkyon Federation Commander Residence
-9611001	The Abscess (Hard) 
+9611001	The Abscess (Hard)
 9618001	Super Quiz Bowl
 9643001	Wonderholme
 9643002	Mockinghall
@@ -2107,9 +2107,9 @@
 9794003	Transgoblification Lab
 9794004	Entrance to Thaumetal Refinery
 9801001	Nexus Traverse
-9801002	Velika 
-9801003	Allemantheia 
-9801004	Kaiator 
+9801002	Velika
+9801003	Allemantheia
+9801004	Kaiator
 9802001	Nexus Traverse
 9803001	Nexus Traverse
 9804001	Kelsaik's Nest
@@ -2193,10 +2193,10 @@
 9873008	Chamber of Anguish (Solo)
 9873009	Altar of Death (Solo)
 9873010	Tomb of Torment (Solo)
-9885001	Dreadspire
+9885001	ExaltedDreadspire
 9885002	Challenge
-9885003	Dreadspire Entrance
-9885004	Dreadspire - Top Challenges
+9885003	Exalted Dreadspire Entrance
+9885004	Exalted Dreadspire - Top Challenges
 9887001	Bastion of Lok (Solo)
 9887002	Bastion of Lok (Solo)
 9887003	Atel Akaad Stronghold (Solo)
@@ -2215,8 +2215,8 @@
 9916001	Sky Cruiser Endeavor (Hard)
 9916002	Trellum Consurgo's Southern Gate
 9916003	Control Room (Hard)
-9916004	Engine Room (Hard) 
-9916005	Sky Cruiser Deck (Hard) 
+9916004	Engine Room (Hard)
+9916005	Sky Cruiser Deck (Hard)
 9920000	Antaroth's Abyss (Hard) - Entrance
 9920001	Antaroth's Abyss (Hard) - The Confines
 9920002	Antaroth's Abyss (Hard) - Execution Ground
@@ -2298,4 +2298,70 @@
 39270001	Fluffy Arena
 96431504	Shortcut
 302700001	Forbidden Arena Entrance
-320400001	Lumikan's Dream Entrance
+320400001	Catalepticon Entrance
+3041	Damned Citadel
+3044	Stormed Citadel
+3047	Hall of the Argon Queen
+3147	Hall of the Argon Queen (Hard)
+3105	Fusion Laboratory
+3107	Desolarus Testing Grounds
+3108	Cursed Antaroth's Abyss
+3109	Ice Throne
+3152	Draakon Arena (Solo)
+3205	Cursed Fusion Laboratory
+3209	Chaos Ice Throne
+3304	Lumikan's Dark Dream
+3904	Lumikan's Endless Nightmare
+31091	Ice Throne Entrance
+32091	Ice Throne Entrance
+304701	Hall of the Argon Queen
+314701	Hall of the Argon Queen (Hard)
+320901	Chaos Ice Throne
+320902	Ice Throne
+392701	Fluffy Arena Waiting Room
+392702	Fluffy Arena Passage
+976907	Lilith's Chamber
+3041000	Dark Reach Citadel Entrance
+3041001	Top of the Damned Citadel
+3041002	Top of the Damned Citadel
+3041003	Top of the Damned Citadel
+3047000	Entrance to the Hall of the Argon Queen
+3106001	Killing Grounds
+3109001	Throne Entrance
+3109002	Frosty Corridor
+3109003	Frosty Gate
+3109004	Secret Passage to Laboratory
+3109005	Honor Lab
+3109006	Hidden Path
+3109007	Frosty Throne
+5801001	Balderon
+32050021	Verrak Fortress
+320500001	Fusion Laboratory Entrance
+3209001	Throne Entrance
+3209002	Frosty Corridor
+3209003	Frosty Gate
+3209004	Secret Passage to Laboratory
+3209005	Honor Lab
+3209006	Hidden Path
+3209007	Frosty Throne
+3134	Autumn Grove
+3048	Secret Training Camp
+3048001	Secret Training Camp
+3400	Catalepticon (Easy)
+3401	Imperator's Sanctum
+3401001	Imperator's Sanctum
+1003	Western Baldera Camp
+1004	Spring of Arun
+1005	Central Baldera Camp
+1006	Shurian Base
+1008	Cultist Refuge
+1009	Forest of Souls
+1011	Renegade Garden
+3045	Dakuryon Depot
+5801004	Pegasus Platform
+1007	Shurian North Gate
+1010	Shurian Base
+1012	Crossroads of Agony
+3107001	Desolarus Testing Grounds Entrance
+3411	Kazeros' Final Arena
+3412	Terrace of the Shattered Seal

@@ -6977,21 +6977,21 @@
 122033	Common	Common	Common	Призыв: ЭКС-ТЕРМ (MP)			icon_skills.steelvehicle_tex
 122034	Common	Common	Common	Призыв: ЭКС-ТЕРМ (HP)			icon_skills.steelvehicle_tex
 122035	Common	Common	Common	Призыв: ЭКС-ТЕРМ (HP, МР)			icon_skills.steelvehicle_tex
-122036	Common	Common	Common	Призыв: Красный спорткар 2.8			icon_skills.vehicle_sportcar_b_tex
-122037	Common	Common	Common	Призыв: Красный спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_b_tex
-122038	Common	Common	Common	Призыв: Красный спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_b_tex
-122039	Common	Common	Common	Призыв: Красный спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_b_tex
-122040	Common	Common	Common	Призыв: Черный спорткар 2.8			icon_skills.vehicle_sportcar_a_tex
-122041	Common	Common	Common	Призыв: Черный спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_a_tex
-122042	Common	Common	Common	Призыв: Черный спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_a_tex
-122043	Common	Common	Common	Призыв: Черный спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_a_tex
-122044	Common	Common	Common	Призыв: Желтый спорткар 2.8			icon_skills.vehicle_sportcar_tex
-122045	Common	Common	Common	Призыв: Желтый спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_tex
-122046	Common	Common	Common	Призыв: Желтый спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_tex
-122047	Common	Common	Common	Призыв: Желтый спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_tex
-122048	Common	Common	Common	Призыв: Красный спорткар 2.85			icon_skills.vehicle_sportcar_b_tex
-122049	Common	Common	Common	Призыв: Черный спорткар 2.85			icon_skills.vehicle_sportcar_a_tex
-122050	Common	Common	Common	Призыв: Желтый спорткар 2.85			icon_skills.vehicle_sportcar_tex
+122036	Common	Common	Common	Призыв: Красный спорткар RX800			icon_skills.vehicle_sportcar_b_tex
+122037	Common	Common	Common	Призыв: Красный спорткар RX800 (MP)			icon_skills.vehicle_sportcar_b_tex
+122038	Common	Common	Common	Призыв: Красный спорткар RX800 (HP)			icon_skills.vehicle_sportcar_b_tex
+122039	Common	Common	Common	Призыв: Красный спорткар RX800 (HP, МР)			icon_skills.vehicle_sportcar_b_tex
+122040	Common	Common	Common	Призыв: Черный спорткар SX800			icon_skills.vehicle_sportcar_a_tex
+122041	Common	Common	Common	Призыв: Черный спорткар SX800 (MP)			icon_skills.vehicle_sportcar_a_tex
+122042	Common	Common	Common	Призыв: Черный спорткар SX800 (HP)			icon_skills.vehicle_sportcar_a_tex
+122043	Common	Common	Common	Призыв: Черный спорткар SX800 (HP, МР)			icon_skills.vehicle_sportcar_a_tex
+122044	Common	Common	Common	Призыв: Желтый спорткар GX800			icon_skills.vehicle_sportcar_tex
+122045	Common	Common	Common	Призыв: Желтый спорткар GX800 (MP)			icon_skills.vehicle_sportcar_tex
+122046	Common	Common	Common	Призыв: Желтый спорткар GX800 (HP)			icon_skills.vehicle_sportcar_tex
+122047	Common	Common	Common	Призыв: Желтый спорткар GX800 (HP, МР)			icon_skills.vehicle_sportcar_tex
+122048	Common	Common	Common	Призыв: Красный спорткар RX800			icon_skills.vehicle_sportcar_b_tex
+122049	Common	Common	Common	Призыв: Черный спорткар SX800			icon_skills.vehicle_sportcar_a_tex
+122050	Common	Common	Common	Призыв: Желтый спорткар GX800			icon_skills.vehicle_sportcar_tex
 122051	Common	Common	Common	Призыв: Шустрый жук			icon_skills.vehicle_beetle_a_tex
 122052	Common	Common	Common	Призыв: Шустрый жук (MP)			icon_skills.vehicle_beetle_a_tex
 122053	Common	Common	Common	Призыв: Шустрый жук (HP)			icon_skills.vehicle_beetle_a_tex
@@ -7722,8 +7722,8 @@
 1701293	Common	Common	Common	Призыв волка (7 дней)			icon_skills.trans_lion_wolf_tex
 1701294	Common	Common	Common	Призвать цветочную свинку Донну (7 дней)			icon_skills.vehicle_pig_c_tex
 1701295	Common	Common	Common	Призыв Стремительного Куку (7 дней)			icon_skills.vehicle_ostrich_tex
-2000001	Common	Common	Common	Маскировка под Аргафа (жен)			icon_items.rare_potion11_tex
-2000002	Common	Common	Common	Маскировка под Аргафа (муж)			icon_items.rare_potion11_tex
+2000001	Common	Common	Common	Снять маскировку Аргафа			icon_items.rare_potion11_tex
+2000002	Common	Common	Common	Снять маскировку Аргафа			icon_items.rare_potion11_tex
 2222537	Common	Common	Common	Призыв: Люпус аурум			icon_skills.trans_lion_wolf_gold_tex
 2222538	Common	Common	Common	Призыв: Люпус аэрис			icon_skills.trans_lion_wolf_gold_tex
 2222539	Common	Common	Common	Призыв: Люпус ноктус			icon_skills.trans_lion_wolf_black_tex
@@ -8010,7 +8010,7 @@
 8110014	Common	Common	Common	Дар дружбы в честь достижения другом 50 уровня			icon_items.gold_kaia_presentbox_tex
 8110015	Common	Common	Common	Дар дружбы в честь достижения другом 60 уровня			icon_items.presentbox2_tex
 8110016	Common	Common	Common	Дар дружбы в честь достижения другом 70 уровня			icon_items.presentbox1_tex
-8400010	Common	Common	Common	Настой ноктиния			icon_items.union_supplies5_tex
+8400010	Common	Common	Common	Использовать зелье из ноктиния			icon_items.union_supplies5_tex
 8400020	Common	Common	Common	Призыв: Фортуна			icon_skills.horse_lord_c_tex
 8400030	Common	Common	Common	Призыв: Фидес			icon_skills.horse_lord_a_tex
 8400040	Common	Common	Common	Призыв: Виртус			icon_skills.horse_lord_b_tex
@@ -8471,14 +8471,14 @@
 12200288	Common	Common	Common	Полет: Древний могущественный Цин Лун			icon_skills.vehicle_orientaldragon_b_tex
 12200289	Common	Common	Common	Полет: Древний Цин Лун			icon_skills.vehicle_orientaldragon_b_tex
 12200290	Common	Common	Common	Полет: Древний Цин Лун			icon_skills.vehicle_orientaldragon_b_tex
-12200291	Common	Common	Common	Полет: Могущественный Фэй Лун			icon_skills.vehicle_orientaldragon_c_tex
-12200292	Common	Common	Common	Полет: Могущественный Фэй Лун			icon_skills.vehicle_orientaldragon_c_tex
-12200293	Common	Common	Common	Полет: Фэй Лун			icon_skills.vehicle_orientaldragon_c_tex
-12200294	Common	Common	Common	Полет: Фэй Лун			icon_skills.vehicle_orientaldragon_c_tex
-12200295	Common	Common	Common	Полет: Древний могущественный Фэй Лун			icon_skills.vehicle_orientaldragon_d_tex
-12200296	Common	Common	Common	Полет: Древний могущественный Фэй Лун			icon_skills.vehicle_orientaldragon_d_tex
-12200297	Common	Common	Common	Полет: Древний Фэй Лун			icon_skills.vehicle_orientaldragon_d_tex
-12200298	Common	Common	Common	Полет: Древний Фэй Лун			icon_skills.vehicle_orientaldragon_d_tex
+12200291	Common	Common	Common	Полет: Могущественный Фэйлун			icon_skills.vehicle_orientaldragon_c_tex
+12200292	Common	Common	Common	Полет: Могущественный Фэйлун			icon_skills.vehicle_orientaldragon_c_tex
+12200293	Common	Common	Common	Полет: Фэйлун			icon_skills.vehicle_orientaldragon_c_tex
+12200294	Common	Common	Common	Полет: Фэйлун			icon_skills.vehicle_orientaldragon_c_tex
+12200295	Common	Common	Common	Полет: Древний могущественный Фэйлун			icon_skills.vehicle_orientaldragon_d_tex
+12200296	Common	Common	Common	Полет: Древний могущественный Фэйлун			icon_skills.vehicle_orientaldragon_d_tex
+12200297	Common	Common	Common	Полет: Древний Фэйлун			icon_skills.vehicle_orientaldragon_d_tex
+12200298	Common	Common	Common	Полет: Древний Фэйлун			icon_skills.vehicle_orientaldragon_d_tex
 12200299	Common	Common	Common	Призыв: Аквамарин			icon_skills.vehicle_statdragon_b_tex
 12200300	Common	Common	Common	Летное умение: Шустрая метла			icon_skills.vehicle_halloweenbroomstick_a_tex
 12200301	Common	Common	Common	Летное умение: Всемогущая шустрая метла			icon_skills.vehicle_halloweenbroomstick_a_tex
@@ -10281,21 +10281,21 @@
 16000048	Common	Common	Common	Призыв: Радуга (MP)			icon_skills.unicon_tex
 16000049	Common	Common	Common	Призыв: Радуга (HP)			icon_skills.unicon_tex
 16000050	Common	Common	Common	Призыв: Радуга (HP, МР)			icon_skills.unicon_tex
-16000051	Common	Common	Common	Призыв: Красный спорткар 2.8			icon_skills.vehicle_sportcar_b_tex
-16000052	Common	Common	Common	Призыв: Красный спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_b_tex
-16000053	Common	Common	Common	Призыв: Красный спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_b_tex
-16000054	Common	Common	Common	Призыв: Красный спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_b_tex
-16000055	Common	Common	Common	Призыв: Черный спорткар 2.8			icon_skills.vehicle_sportcar_a_tex
-16000056	Common	Common	Common	Призыв: Черный спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_a_tex
-16000057	Common	Common	Common	Призыв: Черный спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_a_tex
-16000058	Common	Common	Common	Призыв: Черный спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_a_tex
-16000059	Common	Common	Common	Призыв: Желтый спорткар 2.8			icon_skills.vehicle_sportcar_tex
-16000060	Common	Common	Common	Призыв: Желтый спорткар 2.8 (MP)			icon_skills.vehicle_sportcar_tex
-16000061	Common	Common	Common	Призыв: Желтый спорткар 2.8 (HP)			icon_skills.vehicle_sportcar_tex
-16000062	Common	Common	Common	Призыв: Желтый спорткар 2.8 (HP, МР)			icon_skills.vehicle_sportcar_tex
-16000063	Common	Common	Common	Призыв: Красный спорткар 2.85			icon_skills.vehicle_sportcar_b_tex
-16000064	Common	Common	Common	Призыв: Черный спорткар 2.85			icon_skills.vehicle_sportcar_a_tex
-16000065	Common	Common	Common	Призыв: Желтый спорткар 2.85			icon_skills.vehicle_sportcar_tex
+16000051	Common	Common	Common	Призыв: Красный спорткар RX800			icon_skills.vehicle_sportcar_b_tex
+16000052	Common	Common	Common	Призыв: Красный спорткар RX800 (MP)			icon_skills.vehicle_sportcar_b_tex
+16000053	Common	Common	Common	Призыв: Красный спорткар RX800 (HP)			icon_skills.vehicle_sportcar_b_tex
+16000054	Common	Common	Common	Призыв: Красный спорткар RX800 (HP, МР)			icon_skills.vehicle_sportcar_b_tex
+16000055	Common	Common	Common	Призыв: Черный спорткар SX800			icon_skills.vehicle_sportcar_a_tex
+16000056	Common	Common	Common	Призыв: Черный спорткар SX800 (MP)			icon_skills.vehicle_sportcar_a_tex
+16000057	Common	Common	Common	Призыв: Черный спорткар SX800 (HP)			icon_skills.vehicle_sportcar_a_tex
+16000058	Common	Common	Common	Призыв: Черный спорткар SX800 (HP, МР)			icon_skills.vehicle_sportcar_a_tex
+16000059	Common	Common	Common	Призыв: Желтый спорткар GX800			icon_skills.vehicle_sportcar_tex
+16000060	Common	Common	Common	Призыв: Желтый спорткар GX800 (MP)			icon_skills.vehicle_sportcar_tex
+16000061	Common	Common	Common	Призыв: Желтый спорткар GX800 (HP)			icon_skills.vehicle_sportcar_tex
+16000062	Common	Common	Common	Призыв: Желтый спорткар GX800 (HP, МР)			icon_skills.vehicle_sportcar_tex
+16000063	Common	Common	Common	Призыв: Красный спорткар RX800			icon_skills.vehicle_sportcar_b_tex
+16000064	Common	Common	Common	Призыв: Черный спорткар SX800			icon_skills.vehicle_sportcar_a_tex
+16000065	Common	Common	Common	Призыв: Желтый спорткар GX800			icon_skills.vehicle_sportcar_tex
 16000066	Common	Common	Common	Призыв: Ночной Кошмар (MP)			icon_skills.horseinferno_tex
 16000067	Common	Common	Common	Призыв: Ночной Кошмар (HP)			icon_skills.horseinferno_tex
 16000068	Common	Common	Common	Призыв: Ночной Кошмар (HP, МР)			icon_skills.horseinferno_tex
@@ -10918,7 +10918,7 @@
 17000129	Common	Common	Common	 			icon_skills.vehicle_bonedragon_c_tex
 17300071	Common	Common	Common	Зелье укрепления			icon_items.rare_potion11_tex
 17300074	Common	Common	Common	Зелье храбрости			icon_items.potion10_tex
-17300087	Common	Common	Common	Фейерверк (снежинки)			icon_items.snowflower_tex
+17300087	Common	Common	Common	Одноразовый фейерверк (снежинки)			icon_items.snowflower_tex
 17300088	Common	Common	Common	Телепорт Гетти			icon_items.scroll2_tex
 17300089	Common	Common	Common	Фейерверк (снежинки) (3 дня)			icon_items.snowflower_tex
 17300090	Common	Common	Common	Телепорт Талфрина			icon_items.townrecall_tex
@@ -12626,14 +12626,14 @@
 19002682	Common	Common	Common	Умный ящик: Благородный небесный дракон			icon_items.gift_box04_tex
 19002683	Common	Common	Common	Умный ящик: Благородный небесный дракон			icon_items.gift_box04_tex
 19002685	Common	Common	Common	Умный ящик: Пришелец с погасшей звезды			icon_items.premiumbox_etc5_tex
-20691703	Common	Common	Common	4-ая гильдия			icon_skills.guildskill0_buff1_tex
+20691703	Common	Common	Common	Штамп гильдии Велика			icon_skills.guildskill0_buff1_tex
 20691704	Common	Common	Common	100 очков доблести гильдии			icon_items.reputationpoint_tex
 20691709	Common	Common	Common	Суп с клецками и бобами			icon_items.event_ricebarsoup01_tex
 20691710	Common	Common	Common	Суп с клецками и фрикадельками			icon_items.event_ricebarsoup02_tex
 20691711	Common	Common	Common	Яичный суп с клецками			icon_items.event_ricebarsoup03_tex
 20691712	Common	Common	Common	Новогодний суп с клецками			icon_items.event_ricebarsoup04_tex
 20699999	Common	Common	Common	Пылающая ярость			icon_shadowset_1.brooch_skill
-22300001	Common	Common	Common	Фейерверк (3 дня)			icon_equipments.firecracker_tex
+22300001	Common	Common	Common	Фейерверк (одноразовый)			icon_equipments.firecracker_tex
 22906000	Common	Common	Common	Свиток телепортации: Приют скитальца			icon_items.townrecall_tex
 23000000	Common	Common	Common	Призыв: Минимобиль			icon_equipments.vehicle_sportcar_c_tex
 23000001	Common	Common	Common	Призыв: Минимобиль (MP)			icon_equipments.vehicle_sportcar_c_tex
@@ -13082,11 +13082,11 @@
 30209103	Common	Common	Common	Зелье быстрого обучения (200-400%, 1 д.)			icon_items.potion20_tex
 30209104	Common	Common	Common	Улучшение умений 15 (1 день)			icon_items.politics_reward_tex
 30209105	Common	Common	Common	Зелье быстрого обучения (500%-1000%, 1 час)			icon_items.potion20_tex
-60010100	Common	Common	Common	Зелье мужества			icon_items.rare_potion1_tex
+60010100	Common	Common	Common	Зелье обновления			icon_items.potion1_tex
 60020100	Common	Common	Common	Священное зелье защиты			icon_items.potion2_tex
 60020206	Common	Common	Common	Снадобье Манксома			icon_items.potion2_tex
 60030100	Common	Common	Common	Оковы Кайи			icon_items.petrolbomb_tex
-60060100	Common	Common	Common	Зелье здоровья			icon_items.potion5_tex
+60060100	Common	Common	Common	Валькионское зелье здоровья			icon_items.potion5_tex
 60060200	Common	Common	Common	Эликсир			icon_items.eagles_potion_level_47_tex
 60070100	Common	Common	Common	Сфера обновления			icon_items.potion1_tex
 60080100	Common	Common	Common	Сфера обновления MP			icon_items.potion3_tex
@@ -13097,7 +13097,7 @@
 60120100	Common	Common	Common	Сфера излечения			icon_items.potion6_tex
 60120200	Common	Common	Common	Тройной дар Нексуса			icon_items.potion2_tex
 60120205	Common	Common	Common	5,000 очков доблести Белликариума			icon_items.reputationpoint_tex
-60120206	Common	Common	Common	Сундук со снаряжением Напряжения			icon_items.k_treasurebox2_tex
+60120206	Common	Common	Common	1,000 очков доблести Белликариума			icon_items.reputationpoint_tex
 60120207	Common	Common	Common	400 очков доблести			icon_items.reputationpoint_tex
 60120208	Common	Common	Common	100 очков доблести Авангарда			icon_items.reputationpoint_tex
 60120209	Common	Common	Common	????			icon_items.reputationpoint_tex
@@ -13110,7 +13110,7 @@
 60130100	Common	Common	Common	Свиток телепортации в безопасное место			icon_items.townrecall_tex
 60130101	Common	Common	Common	Свиток телепортации на Остров Зари			icon_items.townrecall_tex
 60130102	Common	Common	Common	Свиток телепортации в Деревню лесорубов			icon_items.townrecall_tex
-60130103	Common	Common	Common	Свиток телепортации: Кресцентия			icon_items.townrecall_tex
+60130103	Common	Common	Common	Свиток телепортации в Кресцентию			icon_items.townrecall_tex
 60130104	Common	Common	Common	Свиток телепортации в Пополион			icon_items.townrecall_tex
 60130105	Common	Common	Common	Свиток телепортации в Пора-Элину			icon_items.townrecall_tex
 60130106	Common	Common	Common	Свиток телепортации в Чебику			icon_items.townrecall_tex
@@ -13120,7 +13120,7 @@
 60130110	Common	Common	Common	Свиток телепортации в Балдерон			icon_items.townrecall_tex
 60130111	Common	Common	Common	Свиток телепортации в Велику			icon_items.cityrecall_tex
 60130112	Common	Common	Common	Свиток телепортации во Фронтеру			icon_items.townrecall_tex
-60130113	Common	Common	Common	Свиток телепортации: Трия			icon_items.townrecall_tex
+60130113	Common	Common	Common	Свиток телепортации в Трию			icon_items.townrecall_tex
 60130114	Common	Common	Common	Свиток телепортации в Тралион			icon_items.townrecall_tex
 60130115	Common	Common	Common	Свиток телепортации в Акарум			icon_items.townrecall_tex
 60130116	Common	Common	Common	Свиток телепортации в Блеклый камень			icon_items.townrecall_tex
@@ -13138,7 +13138,7 @@
 60130131	Common	Common	Common	Свиток телепортации в Зульфикарскую крепость			icon_items.townrecall_tex
 60130132	Common	Common	Common	Свиток телепортации в Галерею Сирджуки			icon_items.dungeon_recall_tex
 60130133	Common	Common	Common	Свиток телепортации в Аргонские Залы/Обитель Манайи			icon_items.dungeon_recall_tex
-60130134	Common	Common	Common	Атлас			icon_items.travelbook_portal_tex
+60130134	Common	Common	Common	Атлас (15 дней)			icon_items.travelbook_portal_tex
 60130135	Common	Common	Common	Свиток телепортации на платформу дирижабля			icon_items.townrecall_tex
 60130136	Common	Common	Common	Свиток телепортации в Верхний Дозор			icon_items.cityrecall_tex
 60130137	Common	Common	Common	Свиток телепорта: Побережье больших корней Тиарании			icon_items.townrecall_tex
@@ -13197,7 +13197,7 @@
 60130205	Common	Common	Common	Конфета лилипутов			icon_items.icon_janggoe_item_tex_minus
 60130206	Common	Common	Common	Конфета лилипутов			icon_items.icon_janggoe_item_tex_minus
 60130207	Common	Common	Common	Свиток телепортации: Крейсер 'Стремление'			icon_items.dungeon_recall_tex
-60130208	Common	Common	Common	Шанс Велики			icon_items.dungeon_recall_tex
+60130208	Common	Common	Common	[Премиум] Свиток телепортации: Святилище Велики			icon_items.dungeon_recall_tex
 60130209	Common	Common	Common	Свиток телепортации к Жуткому шпилю страха			icon_items.dungeon_recall_tex
 60130210	Common	Common	Common	Свиток телепортации на Хроноплоскость			icon_items.dungeon_recall_tex
 60130211	Common	Common	Common	Свиток телепортации в Акероново пекло			icon_items.dungeon_recall_tex
@@ -13238,7 +13238,7 @@
 60130248	Common	Common	Common	Свиток телепортации: зона ядра			icon_items.dungeon_recall_tex
 60130249	Common	Common	Common	Призыв Велики			icon_items.goldenletter_tex
 60130300	Common	Common	Common	Свиток телепортации Ясрин			icon_items.townrecall_tex
-60131110	Common	Common	Common	Неприступный хранитель кристалла			icon_items.weapon_scrolla12_tex
+60131110	Common	Common	Common	Неприступный хранитель кристалла ветерана			icon_items.weapon_scrolla12_tex
 60131120	Common	Common	Common	Валсекирский свиток ремесел			icon_items.scroll_produce_speedup_tex
 60131121	Common	Common	Common	Особый свиток ремесел			icon_items.scroll_produce_speedup_tex
 60131130	Common	Common	Common	Валсекирский свиток собирателя			icon_items.scroll_collection_expup_tex
@@ -13253,7 +13253,7 @@
 60160112	Common	Common	Common	Костер чармов			icon_items.campfire03_tex
 60193023	Common	Common	Common	Подарок к годовщине			icon_items.gift_box03_tex
 60193024	Common	Common	Common	Коробка с подарком охотника			icon_items.gift_box03_tex
-60193025	Common	Common	Common	미니게임 스킬 테스트용			icon_items.petrolbomb_tex
+60193025	Common	Common	Common	Ударить			icon_equipments.acc_025a_tex
 60193026	Common	Common	Common	Феромон свиньи			icon_equipments.acc_025a_tex
 60193027	Common	Common	Common	Барабанная дробь			icon_equipments.acc_025a_tex
 60193033	Common	Common	Common	Жезл чемпиона			icon_equipments.blood_staff_tex
@@ -13287,7 +13287,7 @@
 60220209	Common	Common	Common	Зелье маны X			icon_items.mp_potion_level_65_tex
 60220250	Common	Common	Common	Большое зелье маны I			icon_items.mp_potion_level_1_tex
 60220251	Common	Common	Common	Большое зелье маны II			icon_items.mp_potion_level_9_tex
-60220252	Common	Common	Common	Большое зелье маны III			icon_items.mp_potion_level_17_tex
+60220252	Common	Common	Common	Экспедиционное зелье маны			icon_items.mp_potion_level_17_tex
 60220253	Common	Common	Common	Большое зелье маны IV			icon_items.mp_potion_level_25_tex
 60220254	Common	Common	Common	Большое зелье маны V			icon_items.mp_potion_level_33_tex
 60220255	Common	Common	Common	Большое зелье маны VI			icon_items.mp_potion_level_41_tex
@@ -13321,7 +13321,7 @@
 60220409	Common	Common	Common	Лечащий эликсир X			icon_items.hp_durable_potion_level_65_tex
 60220450	Common	Common	Common	Крепкий лечащий эликсир I			icon_items.hp_durable_potion_level_1_tex
 60220451	Common	Common	Common	Крепкий лечащий эликсир II			icon_items.hp_durable_potion_level_9_tex
-60220452	Common	Common	Common	Крепкий лечащий эликсир III			icon_items.hp_durable_potion_level_17_tex
+60220452	Common	Common	Common	Экспедиционное зелье лечения			icon_items.hp_durable_potion_level_17_tex
 60220453	Common	Common	Common	Крепкий лечащий эликсир IV			icon_items.hp_durable_potion_level_25_tex
 60220454	Common	Common	Common	Крепкий лечащий эликсир V			icon_items.hp_durable_potion_level_33_tex
 60220455	Common	Common	Common	Крепкий лечащий эликсир VI			icon_items.hp_durable_potion_level_41_tex
@@ -13578,9 +13578,9 @@
 60241100	Common	Common	Common	Багровый чарм II			icon_items.abnormalpaper2_tex
 60241200	Common	Common	Common	Багровый чарм III			icon_items.abnormalpaper3_tex
 60241300	Common	Common	Common	Багровый чарм IV			icon_items.abnormalpaper4_tex
-60241400	Common	Common	Common	Чарм натиска			icon_items.shine_mysterypaper1_tex
-60241500	Common	Common	Common	Чарм бестелесности			icon_items.shine_mysterypaper2_tex
-60241600	Common	Common	Common	Багровый чарм			icon_items.shine_mysterypaper3_tex
+60241400	Common	Common	Common	[Персональный] Великий чарм натиска			icon_items.shine_mysterypaper1_tex
+60241500	Common	Common	Common	[Персональный] Великий чарм бестелесности			icon_items.shine_mysterypaper2_tex
+60241600	Common	Common	Common	[Персональный] Великий багровый чарм			icon_items.shine_mysterypaper3_tex
 60245100	Common	Common	Common	Чарм могущества			icon_items.rare_mysterypaper1_tex
 60245110	Common	Common	Common	Чарм проницательности			icon_items.rare_mysterypaper1_tex
 60245120	Common	Common	Common	Чарм скорости			icon_items.rare_mysterypaper1_tex
@@ -13646,7 +13646,7 @@
 60370301	Common	Common	Common	Пропитанные снадобьем бинты из сильвы			icon_items.bandage3_rare_tex
 60370400	Common	Common	Common	Бинты из шетлы			icon_items.bandage4_tex
 60370401	Common	Common	Common	Пропитанные снадобьем бинты из шетлы			icon_items.bandage4_rare_tex
-60370500	Common	Common	Common	Бинты Лелина			icon_items.perfect_bandage_tex
+60370500	Common	Common	Common	[Персональные] Бинты Лелина			icon_items.perfect_bandage_tex
 60370501	Common	Common	Common	Торуанская закуска			icon_items.ricecake_tex
 60370502	Common	Common	Common	Засахаренный плод тертаса			icon_items.candyapple_tex
 60370600	Common	Common	Common	Бинты из тойры			icon_items.bandage5_tex
@@ -13697,7 +13697,7 @@
 60400302	Common	Common	Common	Разоблачающая водяная бомба			icon_items.songkran_waterball_tex
 60400303	Common	Common	Common	Разоблачающая радужная водяная бомба			icon_items.songkran_rainbowwaterball_tex
 60400305	Common	Common	Common	Пивная кружка Октоберфеста			icon_items.beerglass_tex
-60400306	Common	Common	Common	Волшебная ель			icon_items.xmastree_tex
+60400306	Common	Common	Common	Одноразовая рождественская ель			icon_items.xmastree_tex
 60400307	Common	Common	Common	Щелочная бомба			icon_items.songkran_waterball_tex
 60400308	Common	Common	Common	Щелочная бомбардировка			icon_skills.vehicleex_getoff_tex
 60401100	Common	Common	Common	Огневушка			icon_items.small_firecracker_tex
@@ -13717,7 +13717,7 @@
 60401317	Common	Common	Common	Руководство: Изумрудные пылающие крылья			icon_status.descentofdarkness2_tex
 60401319	Common	Common	Common	Руководство: Угольные пылающие крылья			icon_status.descentofdarkness3_tex
 60401321	Common	Common	Common	Руководство: Пунцовые пылающие крылья			icon_status.descentofdarkness4_tex
-60401323	Common	Common	Common	Аура лунного лотоса			icon_skills.purifyshot_tex
+60401323	Common	Common	Common	Аура лунного лотоса			icon_skills.wood_soul_tex
 60401324	Common	Common	Common	Благословение звездного лотоса			icon_skills.purifyshot_tex
 60401326	Common	Common	Common	Благословение лунного лотоса			icon_skills.purifyshot_tex
 60401400	Common	Common	Common	Фейерверк (восклицательный знак)			icon_items.fireworks_ding_exclam_tex
@@ -13765,18 +13765,18 @@
 60401442	Common	Common	Common	Фейерверк (8)			icon_items.fireworks_num_8_tex
 60401443	Common	Common	Common	Фейерверк (9)			icon_items.fireworks_num_9_tex
 60410100	Common	Common	Common	Свиток воскрешения			icon_items.revival_tex
-60410101	Common	Common	Common	Cвиток полного воскрешения			icon_items.perfect_revival_tex
+60410101	Common	Common	Common	[Персональный] Cвиток полного воскрешения			icon_items.perfect_revival_tex
 60410102	Common	Common	Common	Свиток быстрого воскрешения			icon_items.rare_revival_tex
 60410103	Common	Common	Common	Зимний свиток воскрешения			icon_items.perfect_revival_tex
-60410200	Common	Common	Common	Xлопушка			icon_items.exp_buff_potion1_tex
-60410201	Common	Common	Common	Фейерверк			icon_items.exp_buff_potion2_tex
-60410202	Common	Common	Common	Xлопушка II			icon_items.exp_buff_potion1_tex
-60410203	Common	Common	Common	Зелье храбрости			icon_items.potion10_tex
+60410200	Common	Common	Common	[Персональная] Хлопушка			icon_items.exp_buff_potion1_tex
+60410201	Common	Common	Common	[Персональный] Фейерверк			icon_items.exp_buff_potion2_tex
+60410202	Common	Common	Common	[Персональная] Xлопушка II			icon_items.exp_buff_potion1_tex
+60410203	Common	Common	Common	(Оберег) Зелье храбрости			icon_items.potion10_tex
 60410204	Common	Common	Common	Зелье храбрости II			icon_items.potion10_tex
 60410205	Common	Common	Common	[Интернет-кафе] Зелье храбрости II			icon_items.potion10_tex
 60410206	Common	Common	Common	Сильное зелье храбрости			icon_items.potion10_tex
-60410300	Common	Common	Common	Рог Кайи			icon_items.hp_recovery_potion_tex
-60410400	Common	Common	Common	Благовония Дзерены			icon_items.mp_recovery_potion_tex
+60410300	Common	Common	Common	[Персональный] Рог Кайи			icon_items.hp_recovery_potion_tex
+60410400	Common	Common	Common	[Персональные] Благовония Дзерены			icon_items.mp_recovery_potion_tex
 60410503	Common	Common	Common	Зелье подмастерья (30 минут)			icon_items.parts_lightarmorc14_tex
 60410504	Common	Common	Common	Зелье подмастерья (1 час)			icon_items.parts_lightarmorc14_tex
 60410505	Common	Common	Common	Зелье мастера (30 минут)			icon_items.parts_lightarmorc13_tex
@@ -13879,9 +13879,9 @@
 60410816	Common	Common	Common	Состязания гильдий: шкатулка с несовершенным свитком печати энигмы			icon_items.gift_box03_tex
 60410817	Common	Common	Common	Состязания гильдий: шкатулка с настоем ноктиния			icon_items.gift_box03_tex
 60410818	Common	Common	Common	Состязания гильдий: подарочная шкатулка II			icon_items.gift_box03_tex
-60410890	Common	Common	Common	Неприступный хранитель кристалла (1 час)			icon_items.weapon_scrolla12_tex
-60410891	Common	Common	Common	Неприступный хранитель кристалла (3 часа)			icon_items.weapon_scrolla12_tex
-60410892	Common	Common	Common	Неприступный хранитель кристалла (6 часов)			icon_items.weapon_scrolla12_tex
+60410890	Common	Common	Common	Неприступный хранитель кристалла ветерана (1 час)			icon_items.weapon_scrolla12_tex
+60410891	Common	Common	Common	Неприступный хранитель кристалла ветерана (3 часа)			icon_items.weapon_scrolla12_tex
+60410892	Common	Common	Common	Неприступный хранитель кристалла ветерана (6 часов)			icon_items.weapon_scrolla12_tex
 60410900	Common	Common	Common	Сияющее золотое яйцо			icon_items.event_egg_gold_tex
 60410901	Common	Common	Common	Награда за спасение			icon_items.presentbox2_tex
 60410902	Common	Common	Common	Жирная добыча			icon_items.gift_box01_tex
@@ -13899,7 +13899,7 @@
 60411117	Common	Common	Common	Зелье стража			icon_items.potion10_tex
 60411118	Common	Common	Common	Зелье атаки и исцеления			icon_items.potion10_tex
 60411120	Common	Common	Common	Любовное послание			icon_items.loveletter_tex
-60411200	Common	Common	Common	Благословение богини			icon_items.revivenow_tex
+60411200	Common	Common	Common	[Припасы Федерации] Благословение богини			icon_items.revivenow_tex
 60411210	Common	Common	Common	Призыв NPC: Монти			icon_items.premium_summonnpc_01_tex
 60411211	Common	Common	Common	Призыв NPC: Даймон			icon_items.premium_summonnpc_02_tex
 60411212	Common	Common	Common	Призыв NPC: Фарго			icon_items.premium_summonnpc_03_tex
@@ -14016,7 +14016,7 @@
 60950531	Common	Common	Common	Холодные крылья			icon_items.fallfestival_wing_tex
 60950532	Common	Common	Common	Традиционный шашлык Унылых полей			icon_items.pigling_ribs_tex
 60950533	Common	Common	Common	Тройное угощение Мелсы			icon_items.melissaparty_tex
-60950534	Common	Common	Common	Пиво из Серебристой форели			icon_items.solventd15_tex
+60950534	Common	Common	Common	Вольноземское корешковое пиво			icon_items.solventd15_tex
 60950535	Common	Common	Common	Шевраничное вино			icon_items.solventa12_tex
 60950537	Common	Common	Common	Темное корешковое пиво Лейна			icon_items.solventc15_tex
 60950538	Common	Common	Common	Медовый напиток Дигори из лунной тыквы			icon_items.solventd5_tex
@@ -14069,13 +14069,13 @@
 61015007	Common	Common	Common	Тройной чарм Мистель			icon_items.parts_heavyarmora11_tex
 61015008	Common	Common	Common	Свиток телепортации к Логову Сараваша			icon_items.dungeon_recall_tex
 61016000	Common	Common	Common	Яростный удар сверху I			icon_skills.murderousvent_tex
-61100001	Common	Common	Common	Трехцветный чарм			icon_items.union_point_tex
-61100002	Common	Common	Common	15-Day Everful Nostrum			icon_items.add_extract_potion_2_tex
+61100001	Common	Common	Common	Трехцветный талисман			icon_items.union_point_tex
+61100002	Common	Common	Common	Боевое зелье всемогущества			icon_items.add_extract_potion_2_tex
 61100003	Common	Common	Common	Боевое зелье низкого уровня			icon_items.add_extract_potion_1_tex
 61100004	Common	Common	Common	Боевое зелье среднего уровня			icon_items.add_extract_potion_1_tex
 61100005	Common	Common	Common	Боевое зелье высокого уровня			icon_items.add_extract_potion_1_tex
-61100006	Common	Common	Common	Универсальное зелье: Острота			icon_new.potions.crit_multinostrum_tex
-61100007	Common	Common	Common	Универсальное зелье: Сила			icon_new.potions.power_multinostrum_tex
+61100006	Common	Common	Common	Универсальное зелье: Острота			icon_items.hmp_durable_potion_level_57_tex
+61100007	Common	Common	Common	Универсальное зелье: Сила			icon_items.hmp_durable_potion_level_57_tex
 61100920	Common	Common	Common	Чистый ноктиний (элитный)			icon_items.noctan_tex
 61100921	Common	Common	Common	Чистый ноктиний (редкий)			icon_items.noctan_tex
 61100922	Common	Common	Common	Чистый ноктиний (легендарный)			icon_items.noctan_tex
@@ -14141,8 +14141,8 @@
 61121418	Common	Common	Common	[Событие] Метка хранителя Сигиллумы			icon_items.icon_valkion_medal_tex
 61121419	Common	Common	Common	Заполненная подарочная коробка			icon_items.premiumbox_dress4_tex
 61121420	Common	Common	Common	Маленькая подарочная коробка			icon_items.premiumbox_dress3_tex
-61121421	Common	Common	Common	Старая подарочная коробка			icon_items.premiumbox_dress1_tex
-61121422	Common	Common	Common	Ящик со 'Стильным зимним нарядом (можно красить)'			icon_items.gift_box03_tex
+61121421	Common	Common	Common	Ящик со 'Стильным зимним нарядом'			icon_new.maskofshadows.boxofshadows_tex
+61121422	Common	Common	Common	Ящик со 'Стильным зимним нарядом (можно красить)'			icon_new.maskofshadows.boxofshadows_tex
 61121424	Common	Common	Common	[Передаваемое] 3x Изменение формы - грудь (для купальников 2013, 2014)			icon_items.gift_box04_tex
 61121426	Common	Common	Common	Сундук с золотой броней Асгарда			icon_items.dragon_box03_tex
 61121427	Common	Common	Common	Умный ящик: Сундук с доспехом правителя Атлантиды (не передается)			icon_items.premiumbox_etc4_tex
@@ -14171,17 +14171,17 @@
 61900000	Common	Common	Common	Снежок			icon_items.snowball_tex
 61900002	Common	Common	Common	Шар пламени			icon_skills.fireball_tex
 61900004	Common	Common	Common	Ледяная ловушка			icon_items.snowball_large_tex
-61900007	Common	Common	Common	Зеленый зимний шарф			icon_items.snowmangreen_scroll_tex
-61900008	Common	Common	Common	Желтый зимний шарф			icon_items.snowmanyellow_scroll_tex
-61900009	Common	Common	Common	Синий зимний шарф			icon_items.snowmanblue_scroll_tex
-61900010	Common	Common	Common	Красный зимний шарф			icon_items.snowman_scroll_tex
+61900007	Common	Common	Common	Перевоплощение: зеленый снеговик			icon_items.snowmangreen_scroll_tex
+61900008	Common	Common	Common	Перевоплощение: желтый снеговик			icon_items.snowmanyellow_scroll_tex
+61900009	Common	Common	Common	Перевоплощение: синий снеговик			icon_items.snowmanblue_scroll_tex
+61900010	Common	Common	Common	Перевоплощение: красный снеговик			icon_items.snowman_scroll_tex
 61900011	Common	Common	Common	Свиток опыта: 30% (5 часов)			icon_items.f2p_xpbooster_tex
 61900012	Common	Common	Common	Свиток опыта: 30% (10 часов)			icon_items.f2p_xpbooster_tex
 61900013	Common	Common	Common	Свиток опыта: 30% (30 часов)			icon_items.f2p_xpbooster_tex
 61900014	Common	Common	Common	Свиток опыта: 30% (1 день)			icon_items.f2p_xpbooster_tex
 61900015	Common	Common	Common	Свиток опыта: 30% (7 дней)			icon_items.f2p_xpbooster_tex
 61900016	Common	Common	Common	Свиток опыта: 30% (30 дней)			icon_items.f2p_xpbooster_tex
-61900017	Common	Common	Common	Свиток опыта: 50% (5 часов)			icon_items.f2p_xpbooster_tex
+61900017	Common	Common	Common	Припасы Авангарда: 50% свиток опыта (5 часов)			icon_items.f2p_xpbooster_tex
 61900018	Common	Common	Common	Свиток опыта: 50% (10 часов)			icon_items.f2p_xpbooster_tex
 61900019	Common	Common	Common	Свиток опыта: 50% (30 часов)			icon_items.f2p_xpbooster_tex
 61900020	Common	Common	Common	Свиток опыта: 50% (1 день)			icon_items.f2p_xpbooster_tex
@@ -14190,7 +14190,7 @@
 61900023	Common	Common	Common	Свиток опыта: 100% (5 часов)			icon_items.f2p_xpbooster_tex
 61900024	Common	Common	Common	Свиток опыта: 100% (10 часов)			icon_items.f2p_xpbooster_tex
 61900025	Common	Common	Common	Свиток опыта: 100% (30 часов)			icon_items.f2p_xpbooster_tex
-61900026	Common	Common	Common	Свиток опыта: 100% (1 день)			icon_items.f2p_xpbooster_tex
+61900026	Common	Common	Common	Припасы: Свиток опыта 100% (1 день)			icon_items.f2p_xpbooster_tex
 61900027	Common	Common	Common	Свиток опыта: 100% (7 дней)			icon_items.f2p_xpbooster_tex
 61900028	Common	Common	Common	Свиток опыта: 100% (30 дней)			icon_items.f2p_xpbooster_tex
 61900029	Common	Common	Common	Свиток охотника за монетами: 30% (5 часов)			icon_items.f2p_dropgoldbooster_tex
@@ -14251,13 +14251,13 @@
 61900087	Common	Common	Common	Рожок с двойной порцией мороженого			icon_items.colourful_icecream_tex
 61900088	Common	Common	Common	Коктейль из фруктов			icon_items.bluesmoothie_tex
 61900089	Common	Common	Common	Свиток опыта: 30% (1 час)			icon_items.f2p_xpbooster_tex
-61900090	Common	Common	Common	Свиток опыта: 50% (1 час)			icon_items.f2p_xpbooster_tex
+61900090	Common	Common	Common	[Припасы Федерации] 50% свиток опыта (1 час)			icon_items.f2p_xpbooster_tex
 61900091	Common	Common	Common	Свиток опыта: 100% (1 час)			icon_items.f2p_xpbooster_tex
 61900092	Common	Common	Common	Свиток охотника за монетами: 50% (1 час)			icon_items.f2p_dropgoldbooster_tex
 61900093	Common	Common	Common	Свиток охотника за монетами: 100% (1 час)			icon_items.f2p_dropgoldbooster_tex
-61900094	Common	Common	Common	Преданность Кайе I			icon_items.potion10_tex
-61900095	Common	Common	Common	Свиток опыта: 100% (15 дней)			icon_items.f2p_xpbooster_tex
-61900096	Common	Common	Common	Свиток Признания: 100% (15 дней)			icon_items.f2p_reputationbooster_tex
+61900094	Common	Common	Common	[Припасы Федерации] Преданность Кайе I			icon_items.potion10_tex
+61900095	Common	Common	Common	Припасы: Свиток опыта 100% (15 дней)			icon_items.f2p_xpbooster_tex
+61900096	Common	Common	Common	Припасы: Свиток признания 100% (15 дней)			icon_items.f2p_reputationbooster_tex
 61900097	Common	Common	Common	Свиток опыта: 100% (10 дней)			icon_items.f2p_xpbooster_tex
 61900098	Common	Common	Common	Свиток охотника за монетами: 100% (10 дней)			icon_items.f2p_dropgoldbooster_tex
 61900099	Common	Common	Common	Свиток Щедрости: 100% (10 дней)			icon_items.f2p_questrewardbooster_tex
@@ -14271,25 +14271,25 @@
 61900112	Common	Common	Common	Диско-шар			icon_items.mirrorball_tex
 61900120	Common	Common	Common	Мастерство снаряжения +10% (2 часа)			icon_items.itemxp_10_tex
 61900121	Common	Common	Common	Мастерство снаряжения +10% (1 день)			icon_items.itemxp_10_tex
-61900122	Common	Common	Common	[Событие] Мастерство снаряжения +10% (3 дня)			icon_items.itemxp_10_tex
+61900122	Common	Common	Common	Мастерство снаряжения +10% (3 дня)			icon_items.itemxp_10_tex
 61900123	Common	Common	Common	Мастерство снаряжения +10% (7 дней)			icon_items.itemxp_10_tex
 61900124	Common	Common	Common	Мастерство снаряжения +10% (15 дней)			icon_items.itemxp_10_tex
 61900125	Common	Common	Common	Мастерство снаряжения +10% (30 дней)			icon_items.itemxp_10_tex
 61900126	Common	Common	Common	Мастерство снаряжения +20% (2 часа)			icon_items.itemxp_20_tex
 61900127	Common	Common	Common	Мастерство снаряжения +20% (1 день)			icon_items.itemxp_20_tex
-61900128	Common	Common	Common	[Событие] Мастерство снаряжения +20% (3 дня)			icon_items.itemxp_20_tex
+61900128	Common	Common	Common	Мастерство снаряжения +20% (3 дня)			icon_items.itemxp_20_tex
 61900129	Common	Common	Common	Мастерство снаряжения +20% (7 дней)			icon_items.itemxp_20_tex
 61900130	Common	Common	Common	Мастерство снаряжения +20% (15 дней)			icon_items.itemxp_20_tex
 61900131	Common	Common	Common	Мастерство снаряжения +20% (30 дней)			icon_items.itemxp_20_tex
 61900132	Common	Common	Common	Мастерство снаряжения +25% (2 часа)			icon_items.itemxp_25_tex
-61900133	Common	Common	Common	[Событие] Мастерство снаряжения +25% (1 день)			icon_items.itemxp_25_tex
-61900134	Common	Common	Common	[Событие] Мастерство снаряжения +25% (3 дня)			icon_items.itemxp_25_tex
+61900133	Common	Common	Common	Мастерство снаряжения +25% (1 день)			icon_items.itemxp_25_tex
+61900134	Common	Common	Common	Мастерство снаряжения +25% (3 дня)			icon_items.itemxp_25_tex
 61900135	Common	Common	Common	Мастерство снаряжения +25% (7 дней)			icon_items.itemxp_25_tex
 61900136	Common	Common	Common	Мастерство снаряжения +25% (15 дней)			icon_items.itemxp_25_tex
 61900137	Common	Common	Common	Мастерство снаряжения +25% (30 дней)			icon_items.itemxp_25_tex
 61900138	Common	Common	Common	Мастерство снаряжения +30% (2 часа)			icon_items.itemxp_30_tex
 61900139	Common	Common	Common	Мастерство снаряжения +30% (1 день)			icon_items.itemxp_30_tex
-61900140	Common	Common	Common	[Событие] Мастерство снаряжения +30% (3 дня)			icon_items.itemxp_30_tex
+61900140	Common	Common	Common	Мастерство снаряжения +30% (3 дня)			icon_items.itemxp_30_tex
 61900141	Common	Common	Common	Мастерство снаряжения +30% (7 дней)			icon_items.itemxp_30_tex
 61900142	Common	Common	Common	Мастерство снаряжения +30% (15 дней)			icon_items.itemxp_30_tex
 61900143	Common	Common	Common	Мастерство снаряжения +30% (30 дней)			icon_items.itemxp_30_tex
@@ -14308,9 +14308,9 @@
 61900156	Common	Common	Common	Свиток опыта талантов 100% (30 дней)			icon_items.ep_grow100_tex
 61900157	Common	Common	Common	Зелье быстрого обучения (50%)			icon_items.potion12_tex
 61900158	Common	Common	Common	Зелье быстрого обучения (30%)			icon_items.potion12_tex
-61900159	Common	Common	Common	Зелье быстрого роста (100%-200%) (1 час)			icon_items.potion20_tex
-61900160	Common	Common	Common	Зелье быстрого роста (200%-400%) (1 час)			icon_items.potion20_tex
-61900161	Common	Common	Common	Зелье быстрого роста (300%-600%) (1 час)			icon_items.potion20_tex
+61900159	Common	Common	Common	Зелье быстрого обучения (100%-200%) (1 час)			icon_items.potion20_tex
+61900160	Common	Common	Common	Зелье быстрого обучения (200-400%) (1 час)			icon_items.potion20_tex
+61900161	Common	Common	Common	Зелье быстрого обучения (300%-600%) (1 час)			icon_items.potion20_tex
 61900162	Common	Common	Common	Свиток Признания: 100% (15 дней)			icon_items.f2p_reputationbooster_tex
 61900163	Common	Common	Common	Мастер на все руки +100% (15 д.)			icon_items.ach_title_tex
 61900164	Common	Common	Common	Мастер на все руки +100% (30 д.)			icon_items.ach_title_tex
@@ -14320,7 +14320,7 @@
 61900205	Common	Common	Common	[Событие] Тыквенный чай			icon_items.pumpkin_drink_tex
 61900206	Common	Common	Common	[Событие] Арбузный сок			icon_items.watermelon_juice_tex
 61900207	Common	Common	Common	[Событие] Баранина по-корейски			icon_items.bulgogi_tex
-61900208	Common	Common	Common	Особый ерш Вольноземья			icon_items.research_bomb_tex
+61900208	Common	Common	Common	[Событие] Особый ерш Вольноземья			icon_items.research_bomb_tex
 61900209	Common	Common	Common	Знак храбрости			icon_items.fallfestival_whistle_tex
 61900210	Common	Common	Common	Знак любви			icon_items.q_floweryellow_tex
 61900211	Common	Common	Common	Знак доставщика			icon_items.fallfestival_whistle_tex
@@ -14621,8 +14621,8 @@
 61905918	Common	Common	Common	Редкие символы: валькирия			icon_items.glaiver_tresurebox_silyuka_tex
 61905920	Common	Common	Common	Ящик с бельем 'Тайная гармония'			icon_new.maskofshadows.boxofshadows_tex
 61905923	Common	Common	Common	Умный ящик: Благородный небесный дракон (можно красить)			icon_items.gift_box03_tex
-61985010	Common	Common	Common	[Counter-strike online] Зелье перевоплощения в зомби (муж., 1 час)			icon_items.rare_potion11_tex
-61985011	Common	Common	Common	[Counter-strike online] Зелье перевоплощения в зомби (жен., 1 час)			icon_items.rare_potion11_tex
+61985010	Common	Common	Common	Отмена перевоплощения в зомби			icon_items.rare_potion11_tex
+61985011	Common	Common	Common	Отмена перевоплощения в зомби			icon_items.rare_potion11_tex
 62000001	Common	Common	Common	Музыка Велики			
 62000050	Common	Common	Common	Зелье Канефоры			icon_items.rare_potion11_tex
 62000051	Common	Common	Common	Сильное зелье Канефоры			icon_items.rare_potion11_tex
@@ -14673,7 +14673,7 @@
 63005521	Common	Common	Common	Фейерверк (дракон)			icon_items.firecracker_dragon_tex
 63005522	Common	Common	Common	Тройной чарм Балдера			icon_items.parts_heavyarmora11_tex
 63005524	Common	Common	Common	Ноющая бомба			icon_items.cancel_evade_potion_level_51_tex
-63005525	Common	Common	Common	Фейерверк (солнце)			icon_items.firework2_tex
+63005525	Common	Common	Common	Одноразовый фейерверк			icon_items.firework2_tex
 63005623	Common	Common	Common	Безграничные монеты (1 час)			icon_items.premium_adventurecoininfinite_tex
 63005624	Common	Common	Common	Безграничные монеты (3 часа)			icon_items.premium_adventurecoininfinite_tex
 63005625	Common	Common	Common	Безграничные монеты (5 часов)			icon_items.premium_adventurecoininfinite_tex
@@ -14706,11 +14706,11 @@
 63005652	Common	Common	Common	Монеты скорости IV (30 часов)			icon_items.premium_adventurecoinrecoveryspeedup_04_tex
 63005653	Common	Common	Common	Набор из 50 монет странствий			icon_items.premium_adventurecoincharge_small_01_tex
 63005654	Common	Common	Common	Набор из 100 монет странствий			icon_items.premium_adventurecoincharge_small_02_tex
-63005655	Common	Common	Common	200 монет странствий			icon_items.premium_adventurecoincharge_medium_01_tex
+63005655	Common	Common	Common	Набор из 200 монет странствий			icon_items.premium_adventurecoincharge_medium_01_tex
 63005656	Common	Common	Common	Набор из 400 монет странствий			icon_items.premium_adventurecoincharge_medium_02_tex
 63005657	Common	Common	Common	Набор из 800 монет странствий			icon_items.premium_adventurecoincharge_large_01_tex
 63005658	Common	Common	Common	Набор из 1200 монет странствий			icon_items.premium_adventurecoincharge_large_02_tex
-63005659	Common	Common	Common	Дополнительные входы в подземелья (1 день)			icon_items.dungeonresetscroll_tex
+63005659	Common	Common	Common	Свиток дополнительных ежедневных/еженедельных заходов +1			icon_items.dungeonresetscroll_tex
 63005660	Common	Common	Common	Набор из 120 монет странствий			icon_items.premium_adventurecoincharge_small_03_tex
 63005661	Common	Common	Common	Монеты странствий (150)			icon_items.premium_adventurecoincharge_small_04_tex
 63005662	Common	Common	Common	Кошелек с монетами странствий (1 монета)			icon_items.premium_adventurecoincharge_small_01_tex
@@ -14738,7 +14738,7 @@
 65000001	Common	Common	Common	Слезть			icon_skills.fv_unride_tex
 65000002	Common	Common	Common	Полет			icon_skills.fv_downhill_tex
 65000015	Common	Common	Common	Посадка			icon_skills.flyingcostume_tex
-65000100	Common	Common	Common	Брошь очищения			icon_items.stoneoflife_tex
+65000100	Common	Common	Common	Простая брошь очищения			icon_items.stoneoflife_tex
 65000101	Common	Common	Common	Эссенция Аргонского жреца			icon_items.potion1_tex
 65000102	Common	Common	Common	Эссенция фантомного Келсаика			icon_items.potion1_tex
 65000103	Common	Common	Common	Эссенция Аргонского жреца			icon_items.potion1_tex
@@ -14753,7 +14753,7 @@
 65000511	Common	Common	Common	Брошь драколота			icon_items.brooch_vergos_tex
 65000512	Common	Common	Common	Блестящая брошь богини			icon_items.parts_magicweaponc8_tex
 65000513	Common	Common	Common	Эмблема Красса			icon_items.cachebar_wings_brooch_tex
-65000514	Common	Common	Common	Брошь теней (маг)			icon_new3.beltbrooch.shadow_brooch_mag
+65000514	Common	Common	Common	Брошь уничтожения			icon_items.brooch_blacksun_tex
 65000600	Common	Common	Common	Резная брошь			icon_items.goddess_brooch_tex
 65000601	Common	Common	Common	Резная брошь			icon_items.goddess_brooch_tex
 65000650	Common	Common	Common	Брошь несокрушимости			icon_items.goddess_brooch_tex
@@ -14764,10 +14764,10 @@
 96000833	Common	Common	Common	Умный ящик: Стеклянное оружие			icon_items.premiumbox_weapon4_tex
 96000834	Common	Common	Common	Умный ящик: Стильное черное атласное белье			icon_items.gift_box03_tex
 96000835	Common	Common	Common	Умный ящик: Стильное белое атласное белье			icon_items.gift_box03_tex
-96000836	Common	Common	Common	Умный ящик: Праздничный зимний наряд			icon_items.gift_box04_tex
-96000837	Common	Common	Common	Умный ящик: Яркий зимний наряд			icon_items.gift_box04_tex
+96000836	Common	Common	Common	Умный ящик: Праздничный зимний наряд			icon_items.premiumbox_weapon4_tex
+96000837	Common	Common	Common	Умный ящик: Яркий зимний наряд			icon_items.premiumbox_weapon4_tex
 96000838	Common	Common	Common	Умный ящик: Стильное тропическое белье 'У меня лапки!'			icon_items.gift_box03_tex
-96000839	Common	Common	Common	Умный ящик: Стильное черное белье 'У меня лапки!' 			icon_items.gift_box03_tex
+96000839	Common	Common	Common	Умный ящик: Стильное черное белье 'У меня лапки!'			icon_items.gift_box03_tex
 96000840	Common	Common	Common	Умный ящик: Стильное светлое спортивное белье			icon_items.gift_box03_tex
 96000841	Common	Common	Common	Умный ящик: Стильное розовое спортивное белье			icon_items.gift_box03_tex
 96000842	Common	Common	Common	Умный ящик: Стильное шелковое белье 'Темная ночь'			icon_items.gift_box03_tex
@@ -14799,3 +14799,86 @@
 99910030	Common	Common	Common	Свиток воскрешения членов группы			icon_skills.resurrect_tex
 99910031	Common	Common	Common	Свиток воскрешения			icon_skills.autoresurrect_tex
 99910032	Common	Common	Common	Свиток призыва			icon_skills.recallfriend_tex
+61401324	Common	Common	Common	Благословление звездного лотоса	False		icon_skills.lotusflower_soul_tex
+200201	Common	Common	Berserker	Вспышка гнева	False		icon_skills.provokerage_tex
+14100644	Common	Common	Common	Призыв: Новогодний кумас	False		
+14100645	Common	Common	Common	Призыв: Снежный Буранчик	False		
+98245100	Common	Common	Common	Навык мудрости: Хэйлун	False		icon_skills.vehicle_orientaldragon_black_tex
+98245167	Common	Common	Common	Навык мудрости: Байлун	False		icon_skills.vehicle_orientaldragon_white_tex
+98245200	Common	Common	Common	Навык проклятия: Шандра Манайя	False		icon_skills.vehicle_sandramanaia_a_tex
+98245201	Common	Common	Common	Навык проклятия: Золотая Шандра Манайя	False		icon_skills.vehicle_sandramanaia_b_tex
+98245202	Common	Common	Common	Проклятое умение: Оскверненная Шандра Манайя	False		icon_skills.vehicle_sandramanaia_c_tex
+98245203	Common	Common	Common	Проклятое умение: Ядовитая Шандра Манайя	False		icon_skills.vehicle_sandramanaia_d_tex
+98245204	Common	Common	Common	Проклятое умение: Зараженная Шандра Манайя	False		icon_skills.vehicle_sandramanaia_e_tex
+98245210	Common	Common	Common	Первозданное умение: Оскверненная Шандра Манайя	False		icon_skills.vehicle_sandramanaia_c_tex
+99990000	Common	Common	Common	Эмодзи: Привет	False		icon_skills.hello_emoji_tex
+99990001	Common	Common	Common	Эмодзи: Пока	False		icon_skills.bye_emoji_tex
+99990002	Common	Common	Common	Эмодзи: Готов	False		icon_skills.ready_emoji_tex
+99990003	Common	Common	Common	Эмодзи: Извините	False		icon_skills.sorry_emoji_tex
+99990004	Common	Common	Common	Эмодзи: Все хорошо	False		icon_skills.fine_emoji_tex
+99990005	Common	Common	Common	Эмодзи: Ого	False		icon_skills.wow_emoji_tex
+99990006	Common	Common	Common	Эмодзи: Спасибо за вызов	False		icon_skills.thanks_challenge_emoji_tex
+99990007	Common	Common	Common	Эмодзи: Радость	False		icon_skills.happy_emoji_tex
+99990008	Common	Common	Common	Эмодзи: Грусть	False		icon_skills.sad_emoji_tex
+99990009	Common	Common	Common	Эмодзи: Злость	False		icon_skills.angry_emoji_tex
+99990010	Common	Common	Common	Эмодзи: Смущение	False		icon_skills.shy_emoji_tex
+99990011	Common	Common	Common	Эмодзи: Провокация	False		icon_skills.provoke_emoji_tex
+99990012	Common	Common	Common	Эмодзи: Боевой дух	False		icon_skills.fighting_emoji_tex
+99990013	Common	Common	Common	Эмодзи: Вперед	False		icon_skills.go_emoji_tex
+99990014	Common	Common	Common	Эмодзи: Сюда	False		icon_skills.here_emoji_tex
+99990015	Common	Common	Common	Эмодзи: Щит	False		icon_skills.shield_emoji_tex
+99990016	Common	Common	Common	Эмодзи: Агро	False		icon_skills.aggro_emoji_tex
+99990017	Common	Common	Common	Эмодзи: Механика	False		icon_skills.pattern_emoji_tex
+99990018	Common	Common	Common	Эмодзи: Отмена	False		icon_skills.cancel_emoji_tex
+99990019	Common	Common	Common	Эмодзи: Обморок	False		icon_skills.faint_emoji_tex
+99990020	Common	Common	Common	Эмодзи: Следуй	False		icon_skills.follow_emoji_tex
+99990021	Common	Common	Common	Эмодзи: Уклонение	False		icon_skills.dodge_emoji_tex
+99990022	Common	Common	Common	Эмодзи: Собраться	False		icon_skills.gather_emoji_tex
+99990023	Common	Common	Common	Эмодзи: Разойтись	False		icon_skills.spread_emoji_tex
+99990024	Common	Common	Common	Эмодзи: Нострум	False		icon_skills.nostrum_emoji_tex
+99990025	Common	Common	Common	Эмодзи: Ждать	False		icon_skills.wait_emoji_tex
+99990026	Common	Common	Common	Эмодзи: Быстрее	False		icon_skills.hurry_emoji_tex
+99990027	Common	Common	Common	Эмодзи: Откат	False		icon_skills.cooldown_emoji_tex
+99990028	Common	Common	Common	Эмодзи: MP	False		icon_skills.mp_emoji_tex
+99990029	Common	Common	Common	Эмодзи: Бафф	False		icon_skills.buff_emoji_tex
+99990030	Common	Common	Common	Эмодзи: Урон	False		icon_skills.deal_emoji_tex
+99990031	Common	Common	Common	Эмодзи: Смотри на меня	False		icon_skills.lookme_emoji_tex
+99990032	Common	Common	Common	Эмодзи: Повтор	False		icon_skills.retry_emoji_tex
+99990033	Common	Common	Common	Эмодзи: 1	False		icon_skills.1_emoji_tex
+99990034	Common	Common	Common	Эмодзи: 50	False		icon_skills.50_emoji_tex
+99990035	Common	Common	Common	Эмодзи: 100	False		icon_skills.100_emoji_tex
+99990036	Common	Common	Common	Эмодзи: Разрез	False		icon_skills.slash_emoji_tex
+99990037	Common	Common	Common	Эмодзи: Ножницы	False		icon_skills.scissors_emoji_tex
+99990038	Common	Common	Common	Эмодзи: Камень	False		icon_skills.rock_emoji_tex
+99990039	Common	Common	Common	Эмодзи: Бумага	False		icon_skills.paper_emoji_tex
+99990040	Common	Common	Common	Эмодзи: ОК	False		icon_skills.ok_emoji_tex
+99990041	Common	Common	Common	Эмодзи: Не знаю	False		icon_skills.noidea_emoji_tex
+99990042	Common	Common	Common	Эмодзи: Помощь	False		icon_skills.help_emoji_tex
+99990043	Common	Common	Common	Эмодзи: Годовщина	False		icon_skills.anniversary_emoji_tex
+99990044	Common	Common	Common	Эмодзи: Лаг	False		icon_skills.lag_emoji_tex
+99990045	Common	Common	Common	Эмодзи: Новичок	False		icon_skills.newbie_emoji_tex
+99990046	Common	Common	Common	Эмодзи: Пожалуйста	False		icon_skills.please_emoji_tex
+99990047	Common	Common	Common	Эмодзи: Курение	False		icon_skills.smoking_emoji_tex
+99990048	Common	Common	Common	Эмодзи: Туалет	False		icon_skills.wc_emoji_tex
+99990049	Common	Common	Common	Эмодзи: Отлично	False		icon_skills.goodjob_emoji_tex
+99990050	Common	Common	Common	Эмодзи: Нота	False		icon_skills.musicnote_emoji_tex
+99990051	Common	Common	Common	Эмодзи: Поздравления	False		icon_skills.congrats_emoji_tex
+99990052	Common	Common	Common	Эмодзи: Сесть	False		icon_skills.sit_emoji_tex
+99990053	Common	Common	Common	Эмодзи: Чай	False		icon_skills.tea_emoji_tex
+99990054	Common	Common	Common	Эмодзи: Пес	False		icon_skills.dog_emoji_tex
+99990055	Common	Common	Common	Эмодзи: Спокойной ночи	False		icon_skills.goodnight_emoji_tex
+99990056	Common	Common	Common	Эмодзи: Поддержка Тирано	False		icon_skills.tyranocheer_emoji_tex
+99990057	Common	Common	Common	Эмодзи: Слава	False		icon_skills.glory_emoji_tex
+99990058	Common	Common	Common	Эмодзи: Для тебя	False		icon_skills.foryou_emoji_tex
+99990059	Common	Common	Common	Эмодзи: Спасибо	False		icon_skills.thanks_emoji_tex
+99990060	Common	Common	Common	Эмодзи: Хорошо	False		icon_skills.good_emoji_tex
+98245025	Common	Common	Common	Умение полета: Всемогущий Цейлун	False		icon_skills.vehicle_orientaldragon_b_tex
+98245027	Common	Common	Common	Умение полета: Всемогущий Фейлун	False		icon_skills.vehicle_orientaldragon_d_tex
+14600699	Common	Common	Common	Умный ящик: Праздничный зимний костюм			icon_items.gift_box04_tex
+14600700	Common	Common	Common	Умный ящик: Праздничный зимний костюм			icon_items.gift_box04_tex
+14600701	Common	Common	Common	Умный ящик: Праздничный зимний костюм (7 дней)			icon_items.gift_box04_tex
+61121423	Common	Common	Common	Умный ящик: Благородный небесный дракон (можно красить)			icon_new.maskofshadows.boxofshadows_tex
+65000515	Common	Common	Common	Брошь разгневанной Кайи			icon_items.brooch_blacksun_tex
+99996767	Common	Common	Common	Временная бомба			icon_items.bomb4_tex
+99920001	Common	Common	Common	Красное вино			icon_items.redwine_tex
+99920002	Common	Common	Common	Белое вино			icon_items.whitewine_tex

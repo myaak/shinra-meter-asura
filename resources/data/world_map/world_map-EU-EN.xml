@@ -7,12 +7,12 @@
     </Guard>
     <Guard id="2" mapId="WMap_ATW_Guard" nameId="202" continentId="13">
       <Section id="7" mapId="WMap_ATW_Death_Field" nameId="13001" />
-      <Section id="8" mapId="WMap_ATW_Death_Vill" nameId="13031" />
+      <Section id="8" mapId="WMap_ATW_Death_Vill" nameId="13031" type="town" />
       <Section id="9" mapId="WMap_ATW_Death_Empty" nameId="13001" />
     </Guard>
     <Guard id="3" mapId="WMap_ANC_Guard" nameId="203" continentId="7001">
-      <Section id="11" mapId="WMap_ANC_Vill_01" nameId="59001" />
-      <Section id="12" mapId="WMap_ANC_Vill_02" nameId="60001" />
+      <Section id="11" mapId="WMap_ANC_Vill_01" nameId="59001" type="town" />
+      <Section id="12" mapId="WMap_ANC_Vill_02" nameId="60001" type="town" />
       <Section id="13" mapId="WMap_ANC_Field_01" nameId="2001" />
       <Section id="14" mapId="WMap_ANC_Field_02" nameId="3001" />
       <Section id="15" mapId="WMap_ANC_Field_03" nameId="5001" />
@@ -20,10 +20,10 @@
       <Section id="17" mapId="WMap_ANC_Field_04" nameId="7001" />
     </Guard>
     <Guard id="4" mapId="WMap_ASE_Guard" nameId="204" continentId="7002">
-      <Section id="21" mapId="WMap_ASE_Vill_01" nameId="67001" />
+      <Section id="21" mapId="WMap_ASE_Vill_01" nameId="67001" type="town" />
       <Section id="22" mapId="WMap_ASE_Field_01" nameId="15001" />
       <Section id="23" mapId="WMap_ASE_Field_03" nameId="17001" />
-      <Section id="24" mapId="WMap_ASE_Vill_02" nameId="68001" />
+      <Section id="24" mapId="WMap_ASE_Vill_02" nameId="68001" type="town" />
       <Section id="25" mapId="WMap_ASE_Field_02" nameId="16001" />
       <Section id="26" mapId="WMap_ASE_Field_04" nameId="23001" />
       <Section id="28" mapId="WMap_DG_ENC_1F" nameId="22002" type="dungeon" />
@@ -34,20 +34,20 @@
     </Guard>
     <Guard id="5" mapId="WMap_ASW_Guard" nameId="205" continentId="7003">
       <Section id="41" mapId="WMap_ASW_Field_02" nameId="18001" />
-      <Section id="42" mapId="WMap_ASW_Vill_01" nameId="65001" />
+      <Section id="42" mapId="WMap_ASW_Vill_01" nameId="65001" type="town" />
       <Section id="43" mapId="WMap_ASW_Field_01" nameId="19001" />
       <Section id="44" mapId="WMap_ASW_Field_03" nameId="21001" />
       <Section id="45" mapId="WMap_DG_MOD_B1F" nameId="20002" type="dungeon" />
       <Section id="46" mapId="WMap_DG_MOD_B2F" nameId="20003" type="dungeon" />
       <Section id="47" mapId="WMap_DG_MOD_B3F" nameId="20004" type="dungeon" />
-      <Section id="48" mapId="WMap_ASW_Vill_02" nameId="66001" />
+      <Section id="48" mapId="WMap_ASW_Vill_02" nameId="66001" type="town" />
       <Section id="49" mapId="WMap_ASW_Field_04" nameId="24001" />
       <Section id="51" mapId="WMap_DG_TOC_B1F" nameId="25001" type="dungeon" />
       <Section id="52" mapId="WMap_DG_TOC_B2F" nameId="25002" type="dungeon" />
     </Guard>
     <Guard id="6" mapId="WMap_AEN_Guard" nameId="206" continentId="7004">
       <Section id="56" mapId="WMap_AEN_Field_05" nameId="4001" />
-      <Section id="57" mapId="WMap_AEN_Vill_01" nameId="61001" />
+      <Section id="57" mapId="WMap_AEN_Vill_01" nameId="61001" type="town" />
       <Section id="58" mapId="WMap_AEN_Field_03" nameId="10001" />
       <Section id="60" mapId="WMap_DG_CIC_1F" nameId="8001" type="dungeon" />
       <Section id="61" mapId="WMap_DG_CIC_B1F" nameId="8002" type="dungeon" />
@@ -57,7 +57,7 @@
       <Section id="65" mapId="WMap_DG_GDT_B1F" nameId="9002" type="dungeon" />
       <Section id="66" mapId="WMap_DG_GDT_B2F" nameId="9003" type="dungeon" />
       <Section id="67" mapId="WMap_DG_GDT_B3F" nameId="9004" type="dungeon" />
-      <Section id="68" mapId="WMap_AEN_Vill_02" nameId="62001" />
+      <Section id="68" mapId="WMap_AEN_Vill_02" nameId="62001" type="town" />
       <Section id="69" mapId="WMap_AEN_Field_04" nameId="12001" />
       <Section id="70" mapId="WMap_AEN_Field_02" nameId="11001" />
       <Section id="71" mapId="WMap_DG_PIC_1F" nameId="11005" type="dungeon" />
@@ -74,7 +74,7 @@
       <Section id="103" mapId="WMap_AL_Field_03" nameId="72003" />
     </Guard>
     <Guard id="11" mapId="WMap_HSC_Guard" nameId="211" continentId="7014">
-      <Section id="106" mapId="WMap_HSC_Vill_01" nameId="74001" />
+      <Section id="106" mapId="WMap_HSC_Vill_01" nameId="74001" type="town" />
       <Section id="107" mapId="WMap_HSC_Field_01" nameId="35001" />
       <Section id="108" mapId="WMap_HSC_Field_02" nameId="36001" />
       <Section id="110" mapId="WMap_DG_DOD_B1F" nameId="37001" type="dungeon" />
@@ -84,8 +84,8 @@
     </Guard>
     <Guard id="12" mapId="WMap_HWC_Guard" nameId="212" continentId="7012">
       <Section id="121" mapId="WMap_HWC_Field_01" nameId="31001" />
-      <Section id="122" mapId="WMap_HWC_Vill_01" nameId="73001" />
-      <Section id="123" mapId="WMap_HWC_Vill_02" nameId="83001" />
+      <Section id="122" mapId="WMap_HWC_Vill_01" nameId="73001" type="town" />
+      <Section id="123" mapId="WMap_HWC_Vill_02" nameId="83001" type="town" />
       <Section id="124" mapId="WMap_HWC_Field_02" nameId="32001" />
       <Section id="125" mapId="WMap_HWC_Field_03" nameId="34001" />
       <Section id="127" mapId="WMap_DG_HAC_1F" nameId="33004" type="dungeon" />
@@ -100,15 +100,15 @@
     </Guard>
     <Guard id="13" mapId="WMap_HNC_Guard" nameId="213" continentId="7011">
       <Section id="102" mapId="WMap_AL_Field_04" nameId="72002" />
-      <Section id="141" mapId="WMap_HNC_Vill_01" nameId="69001" />
+      <Section id="141" mapId="WMap_HNC_Vill_01" nameId="69001" type="town" />
       <Section id="142" mapId="WMap_HNC_Field_01" nameId="26001" />
-      <Section id="143" mapId="WMap_HNC_Vill_02" nameId="70001" />
+      <Section id="143" mapId="WMap_HNC_Vill_02" nameId="70001" type="town" />
       <Section id="144" mapId="WMap_HNC_Field_04" nameId="29001" />
       <Section id="145" mapId="WMap_HNC_Field_03" nameId="28001" />
       <Section id="146" mapId="WMap_HNC_Field_02" nameId="27001" />
     </Guard>
     <Guard id="14" mapId="WMap_HEC_Guard" nameId="214" continentId="7013">
-      <Section id="156" mapId="WMap_HEC_Vill_01" nameId="75001" />
+      <Section id="156" mapId="WMap_HEC_Vill_01" nameId="75001" type="town" />
       <Section id="157" mapId="WMap_HEC_Field_01" nameId="40001" />
       <Section id="158" mapId="WMap_HEC_Field_02" nameId="41001" type="dungeon" />
       <Section id="161" mapId="WMap_DG_MIA_2F" nameId="39002" type="dungeon" />
@@ -119,7 +119,7 @@
       <Section id="168" mapId="WMap_DG_TOD_B3F" nameId="42003" type="dungeon" />
     </Guard>
     <Guard id="15" mapId="WMap_HEN_Guard" nameId="215" continentId="7015">
-      <Section id="176" mapId="WMap_HEN_Vill_01" nameId="71001" />
+      <Section id="176" mapId="WMap_HEN_Vill_01" nameId="71001" type="town" />
       <Section id="177" mapId="WMap_HEN_Field_01" nameId="30001" />
     </Guard>
     <Guard id="18" mapId="WMap_KA_Guard" nameId="218" continentId="3">
@@ -127,20 +127,20 @@
       <Section id="202" mapId="WMap_KA_Field_01" nameId="84002" />
     </Guard>
     <Guard id="19" mapId="WMap_SEC_Guard" nameId="219" continentId="7022">
-      <Section id="206" mapId="WMap_SEC_Vill_01" nameId="79001" />
+      <Section id="206" mapId="WMap_SEC_Vill_01" nameId="79001" type="town" />
       <Section id="207" mapId="WMap_SEC_Field_01" nameId="51001" />
       <Section id="208" mapId="WMap_SEC_Field_02" nameId="52001" />
     </Guard>
     <Guard id="20" mapId="WMap_SSC_Guard" nameId="220" continentId="7021">
-      <Section id="221" mapId="WMap_SSC_Vill_02" nameId="81001" />
+      <Section id="221" mapId="WMap_SSC_Vill_02" nameId="81001" type="town" />
       <Section id="222" mapId="WMap_SSC_Field_02" nameId="55001" />
       <Section id="223" mapId="WMap_SSC_Field_01" nameId="54001" />
-      <Section id="224" mapId="WMap_SSC_Vill_01" nameId="80001" />
+      <Section id="224" mapId="WMap_SSC_Vill_01" nameId="80001" type="town" />
       <Section id="225" mapId="WMap_SSC_Field_03" nameId="56001" />
       <Section id="226" mapId="WMap_SSC_Field_04" nameId="57001" />
     </Guard>
     <Guard id="21" mapId="WMap_SWC_Guard" nameId="221" continentId="7023">
-      <Section id="231" mapId="WMap_SWC_Vill_01" nameId="77001" />
+      <Section id="231" mapId="WMap_SWC_Vill_01" nameId="77001" type="town" />
       <Section id="232" mapId="WMap_SWC_Field_01" nameId="47001" />
       <Section id="233" mapId="WMap_SWC_Field_02" nameId="45001" />
       <Section id="235" mapId="WMap_DG_TES_B1F" nameId="46018" type="dungeon" />
@@ -148,12 +148,12 @@
       <Section id="237" mapId="WMap_DG_TES_B3F" nameId="46009" type="dungeon" />
     </Guard>
     <Guard id="22" mapId="WMap_SNC_Guard" nameId="222" continentId="8001">
-      <Section id="247" mapId="WMap_SNC_Vill_01" nameId="76001" />
+      <Section id="247" mapId="WMap_SNC_Vill_01" nameId="76001" type="town" />
       <Section id="249" mapId="WMap_SNC_Field_01" nameId="49001" />
       <Section id="250" mapId="WMap_SNC_Field_02" nameId="50001" />
     </Guard>
     <Guard id="23" mapId="WMap_SWN_Guard" nameId="223" continentId="8001">
-      <Section id="251" mapId="WMap_SWN_Vill_01" nameId="78001" />
+      <Section id="251" mapId="WMap_SWN_Vill_01" nameId="78001" type="town" />
       <Section id="252" mapId="WMap_SWN_Field_01" nameId="48001" />
     </Guard>
     <Guard id="24" mapId="WMap_RNW_Guard" nameId="226" continentId="7031">
@@ -232,6 +232,7 @@
       <Section id="3300" mapId="WMap_DG_Velik_Palace_DG_02" nameId="3300" type="dungeon" />
       <Section id="330001" mapId="WMap_DG_Velik_Palace_DG_01" nameId="3300006" type="dungeon" />
       <Section id="3920" mapId="WMap_DG_MagicalPrison_Extreme" nameId="3920" type="dungeon" />
+      <Section id="3108" mapId="WMap_DG_MagicalPrison_Extreme" nameId="3108" type="dungeon" />
     </Guard>
     <Guard id="2" mapId="" nameId="0" continentId="0">
       <Section id="9036" mapId="WMap_SJ_03" nameId="9036001" />
@@ -278,6 +279,8 @@
       <Section id="3018" mapId="WMap_7DG_Kubel_Fortress" nameId="3018" />
       <Section id="30181" mapId="WMap_7DG_Kubel_Fortress_01" nameId="3018" />
       <Section id="30182" mapId="WMap_7DG_Kubel_Fortress_02" nameId="3018" />
+      <Section id="3041" mapId="WMap_DG_Kubel_Fortress_RM" nameId="3041" />
+      <Section id="3044" mapId="WMap_DG_Kubel_Fortress_RM_02" nameId="3044" />
     </Guard>
     <Guard id="6" mapId="" nameId="0" continentId="0">
       <Section id="9003" mapId="WMap_DG_AEN_A" nameId="9003001" />
@@ -351,6 +354,8 @@
       <Section id="9871" mapId="WMap_DG_SD_06_1p" nameId="9871001" type="dungeon" />
       <Section id="9078" mapId="WMap_T3_Field_04" nameId="9078001" type="dungeon" />
       <Section id="3131" mapId="WMap_HEN_Empty_3206" nameId="3131" type="dungeon" />
+      <Section id="3209" mapId="WMap_DG_Frozen_Throne" nameId="3209" type="dungeon" />
+      <Section id="3109" mapId="WMap_DG_Frozen_Throne_01" nameId="3109" type="dungeon" />
     </Guard>
     <Guard id="13" mapId="" nameId="0" continentId="0">
       <Section id="9002" mapId="WMap_DG_HNC_A" nameId="9002001" />
@@ -438,8 +443,9 @@
       <Section id="97271" mapId="WMap_SWC_SD_02C" nameId="9727002" />
       <Section id="9027" mapId="WMap_SWC_SD_02BH" nameId="9027001" />
       <Section id="90271" mapId="WMap_SWC_SD_02CH" nameId="9027002" />
-      <Section id="3047" mapId="WMap_SWC_SD_02BH" nameId="9027001" />
+      <Section id="3047" mapId="WMap_DG_Reborn_ManayasCore" nameId="3047" />
       <Section id="30471" mapId="WMap_SWC_SD_02CH" nameId="9027002" />
+      <Section id="3147" mapId="WMap_DG_Reborn_ManayasCore_Hard" nameId="3147" />
     </Guard>
     <Guard id="23" mapId="" nameId="0" continentId="0">
       <Section id="3024" mapId="WMap_DG_EX_Guladsh_SD" nameId="3024" type="dungeon" />
@@ -493,6 +499,9 @@
       <Section id="303407" mapId="WMap_DG_RobotFactory_Boss_Hard" nameId="3034" />
       <Section id="3036" mapId="WMap_DG_Airship_1F2F_Hard" nameId="3036" type="dungeon" />
       <Section id="30362" mapId="WMap_DG_Airship_Ext_Hard" nameId="3036001" type="dungeon" />
+      <Section id="3401" mapId="WMap_DG_Durion_01" nameId="3401" type="dungeon" />
+      <Section id="3411" mapId="WMap_DG_Kazeros_Final" nameId="3411" type="dungeon" />
+      <Section id="3412" mapId="WMap_DG_Asura_SealVault" nameId="3412" type="dungeon" />
     </Guard>
     <Guard id="25" mapId="" nameId="0" continentId="9827">
       <Section id="9827" mapId="WMap_A_Island_02" nameId="599001" type="dungeon" />
@@ -502,9 +511,9 @@
     <Guard id="27" mapId="" nameId="0" continentId="0">
       <Section id="3023" mapId="WMap_DG_NewArg" nameId="3023" type="dungeon" />
       <Section id="3032" mapId="WMap_DG_NewArg_01" nameId="3032" type="dungeon" />
-      <Section id="2100001" mapId="WMap_DG_FDI_01" nameId="2100001" />
-      <Section id="2101001" mapId="WMap_DG_FDI_02" nameId="2101001" />
-      <Section id="2102001" mapId="WMap_DG_FDI_03" nameId="2102001" />
+      <Section id="2100001" mapId="WMap_DG_FDI_01" nameId="2100001" type="town" />
+      <Section id="2101001" mapId="WMap_DG_FDI_02" nameId="2101001" type="town" />
+      <Section id="2102001" mapId="WMap_DG_FDI_03" nameId="2102001" type="town" />
       <Section id="2103001" mapId="WMap_DG_FDI_04_1F" nameId="2103001" type="dungeon" />
       <Section id="2103002" mapId="WMap_DG_FDI_04_2F" nameId="2103002" type="dungeon" />
       <Section id="2103003" mapId="WMap_DG_FDI_04_3F" nameId="2103003" type="dungeon" />
@@ -518,11 +527,18 @@
       <Section id="3031" mapId="WMap_DG_FDI_Core_PK_P" nameId="3031001" type="dungeon" />
       <Section id="3104" mapId="WMap_DG_Rucmia_3104" nameId="3104" />
       <Section id="3204" mapId="WMap_DG_Rucmia_3204" nameId="3204" />
+      <Section id="3400" mapId="WMap_DG_Rucmia_3104" nameId="3400" />
+      <Section id="3105" mapId="WMap_DG_Logashi_01" nameId="3105" />
+      <Section id="3205" mapId="WMap_DG_Logashi" nameId="3205" />
+      <Section id="9034" mapId="WMap_DG_FDI_FieldBossRaid_DSU" nameId="9034" type="dungeon" />
     </Guard>
     <Guard id="61" mapId="" nameId="0" continentId="0">
       <Section id="9126" mapId="WMap_DG_T5AL5_01" nameId="9126001" type="dungeon" />
       <Section id="7087" mapId="WMap_EX_ASE_SD" nameId="87001" type="dungeon" />
       <Section id="3012" mapId="WMap_DG_T5AL5_02" nameId="9126002" type="dungeon" />
+    </Guard>
+    <Guard id="7" mapId="" nameId="0" continentId="0">
+      <Section id="3045" mapId="WMap_Durion_storage_P" nameId="3045" type="dungeon" />
     </Guard>
   </World>
   <World id="2" mapId="WMap_FDI" nameId="2">
@@ -544,9 +560,9 @@
       <Section id="205001" mapId="WMap_FDI_Field_02" nameId="2000004" />
       <Section id="200203" mapId="WMap_FDI_Field_06" nameId="2000006" />
       <Section id="200204" mapId="WMap_FDI_Field_07" nameId="2000005" />
-      <Section id="2000104" mapId="WMap_FDI_Vill_01" nameId="2000104" />
+      <Section id="2000104" mapId="WMap_FDI_Vill_01" nameId="2000104" type="town" />
       <Section id="2000012" mapId="WMap_FDI_Vill_02" nameId="2000012" type="dungeon" />
-      <Section id="2001013" mapId="WMap_FDI_Vill_03" nameId="2001013" />
+      <Section id="2001013" mapId="WMap_FDI_Vill_03" nameId="2001013" type="town" />
       <Section id="2003007" mapId="WMap_FDI_Vill_04_B1" nameId="2003018" type="dungeon" />
       <Section id="2003019" mapId="WMap_FDI_Vill_04_B2" nameId="2003022" type="dungeon" />
       <Section id="2003020" mapId="WMap_FDI_Vill_04_B3" nameId="2003023" type="dungeon" />
